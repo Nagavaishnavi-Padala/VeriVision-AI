@@ -1,0 +1,17 @@
+random_seed: 42
+
+visualization:
+  max_image_side: 1024
+  residual_blur_radius: 1.0
+  patch_grid_size: 8
+  occlusion_grid_size: 3
+  figure_dpi: 180
+
+paths:
+  output_directory: artifacts/explanations
+  metrics_directory: results/metrics/explainability
+  figures_directory: results/figures/explainability
+  semantic_cache: features_cache/semantic
+  forensic_cache: features_cache/forensic
+  validation_manifest: data/splits/clean_validation.csv
+  test_manifest: data/splits/clean_test.csv

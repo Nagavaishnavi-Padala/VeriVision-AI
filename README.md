@@ -48,7 +48,7 @@ Under Development
 - [x] Module 08 - Image Prediction Pipeline
 - [x] Module 09 - Model Evaluation and Comparative Analysis
 - [x] Module 10 - Generalization and Robustness
-- [ ] Module 11 - Explainable AI
+- [x] Module 11 - Explainable AI
 - [ ] Module 12 - Backend Development
 - [ ] Module 13 - Frontend Development
 - [ ] Module 14 - System Integration and Testing
@@ -301,3 +301,31 @@ previously calibrated anomaly threshold.
 
 For additional information, refer to
 [Robustness Documentation](docs/robustness.md).
+
+## Explainable AI
+
+VeriVision AI provides visual and numerical
+explanations of its image authentication results.
+
+The explanation pipeline includes:
+
+- Noise residual visualization
+- Frequency spectrum analysis
+- Patch-level forensic heatmaps
+- Occlusion-based region sensitivity
+- Semantic and forensic feature group analysis
+
+### Explain an Image
+
+    python -m scripts.explain_image --image "path/to/image.jpg"
+
+### Comparative Explanation
+
+![Explanation Comparison](results/figures/explainability/explanation_comparison.png)
+
+The visualizations describe suspicious image
+characteristics and model sensitivity without
+providing definitive evidence of AI generation.
+
+For additional information, refer to
+[Explainability Documentation](docs/explainability.md).
