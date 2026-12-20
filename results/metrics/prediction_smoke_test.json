@@ -1,0 +1,20 @@
+{
+    "image_name": "000000354307.jpg",
+    "format": "JPEG",
+    "width": 500,
+    "height": 375,
+    "file_size_bytes": 95020,
+    "prediction": 0,
+    "label": "Likely authentic",
+    "anomaly_score": 0.4470089176270691,
+    "threshold": 0.4619608552243838,
+    "score_minus_threshold": -0.014951937597314668,
+    "is_anomalous": false,
+    "disclaimer": "Anomaly-based prediction, not definitive proof of AI generation or authenticity.",
+    "semantic_dimensions": 384,
+    "forensic_dimensions": 72,
+    "fused_dimensions": 284,
+    "device": "cuda",
+    "processing_time_seconds": 0.4562,
+    "source": "validation_smoke_test"
+}

@@ -45,7 +45,7 @@ Under Development
 - [x] Module 05 - Forensic Feature Extraction
 - [x] Module 06 - Feature Fusion and Dimensionality Reduction
 - [x] Module 07 - Anomaly Detection and Model Training
-- [ ] Module 08 - Image Prediction Pipeline
+- [x] Module 08 - Image Prediction Pipeline
 - [ ] Module 09 - Model Evaluation
 - [ ] Module 10 - Generalization and Robustness
 - [ ] Module 11 - Explainable AI
@@ -226,3 +226,22 @@ requiring AI-generated training examples.
 
 For additional information, refer to
 [Anomaly Detection Documentation](docs/anomaly_detection.md).
+
+## Image Prediction
+
+VeriVision AI supports end-to-end image prediction
+using the trained semantic and forensic feature
+fusion pipeline and Isolation Forest detector.
+
+### Predict an Image
+
+```cmd
+python -m scripts.predict_image --image "path/to/image.jpg"
+```
+
+The system reports the prediction label, anomaly
+score, calibrated threshold, image metadata and
+processing time.
+
+For detailed instructions, refer to
+[Image Prediction Documentation](docs/image_prediction.md).

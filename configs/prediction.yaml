@@ -1,0 +1,17 @@
+prediction:
+  device: "auto"
+
+  max_image_size_mb: 10
+  max_image_pixels: 40000000
+  minimum_dimension: 32
+
+  supported_formats:
+    - "JPEG"
+    - "PNG"
+    - "WEBP"
+
+  fusion_pipeline: "artifacts/fusion/fusion_pipeline.joblib"
+  anomaly_model: "artifacts/anomaly/isolation_forest.joblib"
+  threshold_file: "artifacts/anomaly/threshold.json"
+
+  validation_manifest: "data/splits/clean_validation.csv"
