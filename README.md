@@ -42,7 +42,7 @@ Under Development
 - [x] Module 02: Dataset Collection and Organization
 - [x] Module 03 - Image Preprocessing
 - [x] Module 04: Semantic Feature Extraction
-- [ ] Module 05 - Forensic Feature Extraction
+- [x] Module 05 - Forensic Feature Extraction
 - [ ] Module 06 - Feature Fusion and Dimensionality Reduction
 - [ ] Module 07 - Anomaly Detection and Model Training
 - [ ] Module 08 - Image Prediction Pipeline
@@ -173,3 +173,22 @@ and feature validation.
 
 For additional information, refer to
 [Semantic Feature Documentation](docs/semantic_features.md).
+
+## Forensic Feature Extraction
+
+VeriVision AI extracts 72-dimensional handcrafted
+forensic representations using FFT, DCT, noise
+residual analysis, compression artifact statistics
+and Local Binary Patterns.
+
+The extraction pipeline preserves native image
+resolution and supports resumable batch processing.
+
+Semantic and forensic feature records are aligned
+using the cleaned dataset manifest.
+
+![Forensic Features](results/figures/forensic_features.png)
+
+For additional information, refer to
+[Forensic Feature Documentation](docs/forensic_features.md).
+

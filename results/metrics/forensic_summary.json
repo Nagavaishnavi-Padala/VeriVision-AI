@@ -1,0 +1,43 @@
+{
+    "total_images": 6000,
+    "feature_dim": 72,
+    "feature_shape": [
+        6000,
+        72
+    ],
+    "dtype": "float32",
+    "all_finite": true,
+    "patch_size": 128,
+    "feature_groups": {
+        "FFT": 16,
+        "DCT": 16,
+        "Noise": 12,
+        "Compression": 8,
+        "LBP": 20
+    },
+    "manifest_sha256": "5dd9e9c622424f63f9538025e4747eb6930ab2306bdb0bf3487bc4fc6f8ab855",
+    "execution_time_seconds": 146.54,
+    "splits": {
+        "train": {
+            "images": 3500,
+            "feature_shape": [
+                3500,
+                72
+            ]
+        },
+        "validation": {
+            "images": 500,
+            "feature_shape": [
+                500,
+                72
+            ]
+        },
+        "test": {
+            "images": 2000,
+            "feature_shape": [
+                2000,
+                72
+            ]
+        }
+    }
+}

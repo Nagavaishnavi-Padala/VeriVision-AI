@@ -1,0 +1,9 @@
+forensic:
+  patch_size: 128
+  feature_dim: 72
+  checkpoint_interval: 100
+
+  input_manifest: "data/splits/clean_manifest.csv"
+  output_directory: "features_cache/forensic"
+  summary_file: "results/metrics/forensic_summary.json"
+  figure_file: "results/figures/forensic_features.png"
