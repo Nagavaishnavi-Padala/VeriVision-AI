@@ -40,7 +40,7 @@ Under Development
 - [x] Module 00 - GitHub Repository Creation
 - [x] Module 01 - Project Environment Setup
 - [x] Module 02: Dataset Collection and Organization
-- [ ] Module 03 - Image Preprocessing
+- [x] Module 03 - Image Preprocessing
 - [ ] Module 04 - Semantic Feature Extraction
 - [ ] Module 05 - Forensic Feature Extraction
 - [ ] Module 06 - Feature Fusion and Dimensionality Reduction
@@ -145,3 +145,17 @@ zero-shot detection experiments.
 
 For additional information, refer to
 [Dataset Documentation](docs/dataset.md).
+
+## Image Preprocessing
+
+The preprocessing module validates image integrity,
+identifies corrupt images, checks for exact pixel
+duplicates and screens for cross-split near-duplicates.
+
+Separate semantic and forensic preprocessing pipelines
+preserve the information required for feature extraction.
+
+![Preprocessing Summary](results/figures/preprocessing_summary.png)
+
+For additional information, refer to
+[Preprocessing Documentation](docs/preprocessing.md).

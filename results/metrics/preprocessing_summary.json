@@ -1,0 +1,32 @@
+{
+    "input_images": 6000,
+    "accepted_images": 6000,
+    "rejected_images": 0,
+    "label_conflicts": 0,
+    "phash_threshold": 4,
+    "rejection_reasons": {},
+    "image_formats": {
+        "JPEG": 5111,
+        "PNG": 889
+    },
+    "splits": {
+        "train": {
+            "before": 3500,
+            "after": 3500,
+            "authentic": 3500,
+            "synthetic": 0
+        },
+        "validation": {
+            "before": 500,
+            "after": 500,
+            "authentic": 500,
+            "synthetic": 0
+        },
+        "test": {
+            "before": 2000,
+            "after": 2000,
+            "authentic": 1000,
+            "synthetic": 1000
+        }
+    }
+}

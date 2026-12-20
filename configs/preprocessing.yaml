@@ -1,0 +1,11 @@
+preprocessing:
+  semantic_size: 224
+  minimum_dimension: 32
+  phash_threshold: 4
+
+  input_manifest: "data/splits/dataset_manifest.csv"
+  output_directory: "data/splits"
+
+  audit_file: "results/metrics/preprocessing_audit.csv"
+  summary_file: "results/metrics/preprocessing_summary.json"
+  figure_file: "results/figures/preprocessing_summary.png"
