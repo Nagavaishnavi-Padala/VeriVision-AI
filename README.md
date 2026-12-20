@@ -44,7 +44,7 @@ Under Development
 - [x] Module 04: Semantic Feature Extraction
 - [x] Module 05 - Forensic Feature Extraction
 - [x] Module 06 - Feature Fusion and Dimensionality Reduction
-- [ ] Module 07 - Anomaly Detection and Model Training
+- [x] Module 07 - Anomaly Detection and Model Training
 - [ ] Module 08 - Image Prediction Pipeline
 - [ ] Module 09 - Model Evaluation
 - [ ] Module 10 - Generalization and Robustness
@@ -209,3 +209,20 @@ feature transformation for future predictions.
 
 For more information, refer to
 [Feature Fusion Documentation](docs/feature_fusion.md).
+
+## Anomaly Detection
+
+VeriVision AI uses an Isolation Forest model
+trained exclusively on authentic image features.
+
+The model operates on the 284-dimensional fused
+PCA representation.
+
+Anomaly detection thresholds are calibrated
+using authentic validation images without
+requiring AI-generated training examples.
+
+![Anomaly Score Distribution](results/figures/anomaly_score_distribution.png)
+
+For additional information, refer to
+[Anomaly Detection Documentation](docs/anomaly_detection.md).

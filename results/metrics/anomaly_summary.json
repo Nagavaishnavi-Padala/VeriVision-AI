@@ -1,0 +1,50 @@
+{
+    "algorithm": "Isolation Forest",
+    "feature_dim": 284,
+    "training_samples": 3500,
+    "calibration_samples": 500,
+    "n_estimators": 200,
+    "max_samples": 256,
+    "threshold": 0.4619608552243838,
+    "calibration_rank": 476,
+    "target_false_positive_rate": 0.05,
+    "validation_false_positive_rate": 0.048,
+    "score_direction": "higher_is_more_anomalous",
+    "prediction_rule": "score > threshold",
+    "fit_split": "train",
+    "fit_labels": [
+        0
+    ],
+    "calibration_split": "validation",
+    "calibration_labels": [
+        0
+    ],
+    "test_data_used": false,
+    "train_scores": {
+        "minimum": 0.38488404910673196,
+        "maximum": 0.5632391177803582,
+        "mean": 0.4315718263367944,
+        "std": 0.01851221204695594,
+        "median": 0.43005067582171475,
+        "q95": 0.4638481929138098,
+        "anomalous_count": 199,
+        "anomalous_fraction": 0.056857142857142856
+    },
+    "validation_scores": {
+        "minimum": 0.3841498521707042,
+        "maximum": 0.5958015774559512,
+        "mean": 0.43250747409003193,
+        "std": 0.01934418002934326,
+        "median": 0.4312338664449653,
+        "q95": 0.46148766905318633,
+        "anomalous_count": 24,
+        "anomalous_fraction": 0.048
+    },
+    "model_sha256": "dabd0782a0da5f10d1c95a725ba5e10300cfb061ef7148a79e7961290637ff6e",
+    "fusion_pipeline_sha256": "485df83b5c3995e2acb67fb70a5bca250ae5082ee452434ce2412f2ba2acd54e",
+    "train_features_sha256": "73ea092776c9dbff6ff8fb6b8839a92af7f320d6b08ad5ff5e3b172b98761d11",
+    "validation_features_sha256": "90df9f346e97a446b9773ccc42ebdeb6eed0f9505304acb6146418269ffd626e",
+    "config_sha256": "06450dcf2fa0a4010dc014d7f16623e7d10a80d21a476c5af717caf3668c5130",
+    "sklearn_version": "1.9.1",
+    "execution_time_seconds": 0.71
+}
