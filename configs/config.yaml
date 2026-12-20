@@ -1,0 +1,62 @@
+project:
+  name: "VeriVision AI"
+  version: "0.1.0"
+  random_seed: 42
+
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  splits: "data/splits"
+  features_cache: "features_cache"
+  artifacts: "artifacts"
+  results: "results"
+  figures: "results/figures"
+  metrics: "results/metrics"
+
+image:
+  size: 224
+  channels: 3
+  supported_formats:
+    - ".jpg"
+    - ".jpeg"
+    - ".png"
+    - ".webp"
+
+semantic:
+  model_name: "facebook/dinov2-small"
+  embedding_dim: 384
+  freeze_weights: true
+  device: "auto"
+  batch_size: 8
+
+forensic:
+  fft: true
+  dct: true
+  noise_residual: true
+  compression_artifacts: true
+  lbp: true
+
+fusion:
+  normalization: "standard"
+  pca_variance: 0.95
+
+anomaly_detection:
+  algorithm: "isolation_forest"
+  n_estimators: 200
+  contamination: "auto"
+  random_state: 42
+  n_jobs: -1
+
+evaluation:
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1_score
+    - roc_auc
+    - false_positive_rate
+
+backend:
+  host: "127.0.0.1"
+  port: 8000
+  max_upload_size_mb: 10

@@ -38,7 +38,7 @@ Under Development
 ## Development Progress
 
 - [x] Module 00 - GitHub Repository Creation
-- [ ] Module 01 - Project Environment Setup
+- [x] Module 01 - Project Environment Setup
 - [ ] Module 02 - Dataset Collection and Organization
 - [ ] Module 03 - Image Preprocessing
 - [ ] Module 04 - Semantic Feature Extraction
@@ -63,3 +63,62 @@ Vardhaman College of Engineering
 ## Purpose
 
 Academic Major Project
+
+## Environment Setup
+
+### Prerequisites
+
+- Python 3.11
+- Git
+- Visual Studio Code
+- NVIDIA GPU with compatible drivers (recommended)
+
+### Clone the Repository
+
+```cmd
+git clone https://github.com/Nagavaishnavi-Padala/VeriVision-AI.git
+cd VeriVision-AI
+```
+
+### Create a Virtual Environment
+
+```cmd
+py -3.11 -m venv venv
+venv\Scripts\activate
+```
+
+### Install Dependencies
+
+```cmd
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+### Verify Environment
+
+```cmd
+python scripts\check_environment.py
+```
+
+### Development Environment
+
+- Operating System: Windows 11
+- Python: 3.11.9
+- PyTorch: 2.11.0+cu128
+- CUDA: 12.8
+- GPU: NVIDIA GeForce RTX 3050
+- GPU Memory: 4 GB
+- RAM: 16 GB
+
+### Project Configuration
+
+All initial project configuration settings are maintained in
+`configs/config.yaml`.
+
+### Dataset and Model Storage
+
+Datasets, extracted features, trained model weights and
+virtual environments are excluded from GitHub.
+
+These files will be generated or downloaded locally during
+the respective development modules.
