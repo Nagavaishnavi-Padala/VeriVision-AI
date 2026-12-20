@@ -1,0 +1,58 @@
+{
+    "semantic_dim": 384,
+    "forensic_dim": 72,
+    "combined_dim": 456,
+    "reduced_dim": 284,
+    "training_samples": 3500,
+    "semantic_weight": 0.051031036307982884,
+    "forensic_weight": 0.11785113019775793,
+    "group_balancing": true,
+    "target_variance": 0.95,
+    "retained_variance": 0.9503438443151075,
+    "dimension_reduction_percent": 37.71929824561403,
+    "total_images": 6000,
+    "combined_feature_shape": [
+        6000,
+        456
+    ],
+    "fused_feature_shape": [
+        6000,
+        284
+    ],
+    "dtype": "float32",
+    "all_finite": true,
+    "fit_split": "train",
+    "fit_labels": [
+        0
+    ],
+    "manifest_sha256": "5dd9e9c622424f63f9538025e4747eb6930ab2306bdb0bf3487bc4fc6f8ab855",
+    "semantic_sha256": "fe7f5fb6ab1150156992fe30a502a0ecc9548bbc6156224a4580653df765b4ac",
+    "forensic_sha256": "ca0734026c0eb088fa8640c3a7a591a67954364c856fa49b610b66f11ad04372",
+    "config_sha256": "ca068fba7b61ec6588b206aa16da9bbe38d2189d78c0d446af5aa0a355d937d2",
+    "pipeline_sha256": "485df83b5c3995e2acb67fb70a5bca250ae5082ee452434ce2412f2ba2acd54e",
+    "sklearn_version": "1.9.1",
+    "execution_time_seconds": 0.46,
+    "splits": {
+        "train": {
+            "images": 3500,
+            "feature_shape": [
+                3500,
+                284
+            ]
+        },
+        "validation": {
+            "images": 500,
+            "feature_shape": [
+                500,
+                284
+            ]
+        },
+        "test": {
+            "images": 2000,
+            "feature_shape": [
+                2000,
+                284
+            ]
+        }
+    }
+}

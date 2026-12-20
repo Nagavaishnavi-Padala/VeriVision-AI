@@ -43,7 +43,7 @@ Under Development
 - [x] Module 03 - Image Preprocessing
 - [x] Module 04: Semantic Feature Extraction
 - [x] Module 05 - Forensic Feature Extraction
-- [ ] Module 06 - Feature Fusion and Dimensionality Reduction
+- [x] Module 06 - Feature Fusion and Dimensionality Reduction
 - [ ] Module 07 - Anomaly Detection and Model Training
 - [ ] Module 08 - Image Prediction Pipeline
 - [ ] Module 09 - Model Evaluation
@@ -192,3 +192,20 @@ using the cleaned dataset manifest.
 For additional information, refer to
 [Forensic Feature Documentation](docs/forensic_features.md).
 
+## Feature Fusion and Dimensionality Reduction
+
+The system combines 384-dimensional semantic
+embeddings and 72-dimensional forensic features
+into a 456-dimensional representation.
+
+Independent StandardScaler normalization,
+feature group balancing and PCA are applied
+using authentic training images only.
+
+The trained fusion pipeline supports reproducible
+feature transformation for future predictions.
+
+![PCA Explained Variance](results/figures/pca_explained_variance.png)
+
+For more information, refer to
+[Feature Fusion Documentation](docs/feature_fusion.md).

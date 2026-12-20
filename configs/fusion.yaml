@@ -1,0 +1,19 @@
+fusion:
+  semantic_dim: 384
+  forensic_dim: 72
+  combined_dim: 456
+
+  normalization: "standard"
+  balance_feature_groups: true
+  pca_variance: 0.95
+  random_seed: 42
+
+  input_manifest: "data/splits/clean_manifest.csv"
+
+  semantic_directory: "features_cache/semantic"
+  forensic_directory: "features_cache/forensic"
+  output_directory: "features_cache/fusion"
+
+  artifact_directory: "artifacts/fusion"
+  summary_file: "results/metrics/fusion_summary.json"
+  figure_file: "results/figures/pca_explained_variance.png"
