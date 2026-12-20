@@ -41,7 +41,7 @@ Under Development
 - [x] Module 01 - Project Environment Setup
 - [x] Module 02: Dataset Collection and Organization
 - [x] Module 03 - Image Preprocessing
-- [ ] Module 04 - Semantic Feature Extraction
+- [x] Module 04: Semantic Feature Extraction
 - [ ] Module 05 - Forensic Feature Extraction
 - [ ] Module 06 - Feature Fusion and Dimensionality Reduction
 - [ ] Module 07 - Anomaly Detection and Model Training
@@ -159,3 +159,17 @@ preserve the information required for feature extraction.
 
 For additional information, refer to
 [Preprocessing Documentation](docs/preprocessing.md).
+
+## Semantic Feature Extraction
+
+VeriVision AI uses a frozen DINOv2 ViT-S/14 model
+to extract 384-dimensional semantic embeddings.
+
+The semantic feature extraction module supports
+GPU inference, batch processing, resumable extraction
+and feature validation.
+
+![Semantic Features](results/figures/semantic_features.png)
+
+For additional information, refer to
+[Semantic Feature Documentation](docs/semantic_features.md).

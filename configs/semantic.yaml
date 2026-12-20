@@ -1,0 +1,13 @@
+semantic:
+  model_name: "facebook/dinov2-small"
+  embedding_dim: 384
+  image_size: 224
+  batch_size: 8
+  device: "auto"
+  freeze_weights: true
+  random_seed: 42
+
+  input_manifest: "data/splits/clean_manifest.csv"
+  output_directory: "features_cache/semantic"
+  summary_file: "results/metrics/semantic_summary.json"
+  figure_file: "results/figures/semantic_features.png"

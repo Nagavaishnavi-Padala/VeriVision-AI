@@ -1,0 +1,49 @@
+{
+    "model_name": "facebook/dinov2-small",
+    "image_size": 224,
+    "embedding_dim": 384,
+    "total_images": 6000,
+    "manifest_sha256": "5dd9e9c622424f63f9538025e4747eb6930ab2306bdb0bf3487bc4fc6f8ab855",
+    "extractor_sha256": "3d1165dc9392fa1375c94bb701ff962204147283b05a35425b2ea80c9615e424",
+    "preprocessor_sha256": "99bb50c08f91a9fa320cc1fd1e5af5a90cda70c506b0ec1e163de5cdc66b20f2",
+    "model_revision": null,
+    "device": "cuda",
+    "total_parameters": 22056576,
+    "trainable_parameters": 0,
+    "frozen": true,
+    "evaluation_mode": true,
+    "feature_shape": [
+        6000,
+        384
+    ],
+    "dtype": "float32",
+    "all_finite": true,
+    "feature_min": -11.946745872497559,
+    "feature_max": 13.145587921142578,
+    "feature_mean": 0.006495801731944084,
+    "feature_std": 2.4244980812072754,
+    "execution_time_seconds": 139.2,
+    "splits": {
+        "train": {
+            "images": 3500,
+            "feature_shape": [
+                3500,
+                384
+            ]
+        },
+        "validation": {
+            "images": 500,
+            "feature_shape": [
+                500,
+                384
+            ]
+        },
+        "test": {
+            "images": 2000,
+            "feature_shape": [
+                2000,
+                384
+            ]
+        }
+    }
+}
