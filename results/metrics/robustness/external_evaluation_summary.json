@@ -1,0 +1,44 @@
+{
+    "dataset": "Tiny-GenImage",
+    "total_images": 700,
+    "threshold": 0.4619608552243838,
+    "model_retrained": false,
+    "threshold_retuned": false,
+    "conditions": [
+        {
+            "total_images": 700,
+            "accuracy": 0.5685714285714286,
+            "precision": 0.6016949152542372,
+            "recall": 0.4057142857142857,
+            "f1_score": 0.48464163822525597,
+            "roc_auc": 0.5931673469387756,
+            "average_precision": 0.5692577031763598,
+            "balanced_accuracy": 0.5685714285714285,
+            "false_positive_rate": 0.26857142857142857,
+            "specificity": 0.7314285714285714,
+            "true_negatives": 256,
+            "false_positives": 94,
+            "false_negatives": 208,
+            "true_positives": 142,
+            "condition": "jpeg_95"
+        },
+        {
+            "total_images": 700,
+            "accuracy": 0.5714285714285714,
+            "precision": 0.6126126126126126,
+            "recall": 0.38857142857142857,
+            "f1_score": 0.4755244755244755,
+            "roc_auc": 0.5861061224489796,
+            "average_precision": 0.5624392876601055,
+            "balanced_accuracy": 0.5714285714285714,
+            "false_positive_rate": 0.24571428571428572,
+            "specificity": 0.7542857142857143,
+            "true_negatives": 264,
+            "false_positives": 86,
+            "false_negatives": 214,
+            "true_positives": 136,
+            "condition": "original"
+        }
+    ],
+    "execution_time_seconds": 360.81
+}

@@ -1,0 +1,29 @@
+random_seed: 42
+
+external_dataset:
+  repo_id: TheKernel01/Tiny-GenImage
+  revision: "6fe130484ab982d389a3b3094be38111757ecba3"
+  split: validation
+  authentic_samples: 350
+  samples_per_generator: 50
+  download_directory: data/downloads/tiny_genimage
+  output_directory: data/raw/external_genimage
+  manifest: data/splits/external_test.csv
+
+robustness:
+  authentic_samples: 90
+  samples_per_generator: 10
+  jpeg_qualities:
+    - 95
+    - 50
+  resize_factor: 0.5
+  blur_radius: 2.0
+  noise_std: 5.0
+
+paths:
+  clean_manifest: data/splits/clean_manifest.csv
+  anomaly_summary: results/metrics/anomaly_summary.json
+  model: artifacts/anomaly/isolation_forest.joblib
+  fusion: artifacts/fusion/fusion_pipeline.joblib
+  results: results/metrics/robustness
+  figures: results/figures/robustness

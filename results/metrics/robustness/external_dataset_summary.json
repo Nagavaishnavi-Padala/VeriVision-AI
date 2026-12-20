@@ -1,0 +1,22 @@
+{
+    "dataset": "TheKernel01/Tiny-GenImage",
+    "revision": "6fe130484ab982d389a3b3094be38111757ecba3",
+    "source_split": "validation",
+    "total_images": 700,
+    "authentic_images": 350,
+    "synthetic_images": 350,
+    "rejected_candidates": 0,
+    "generator_distribution": {
+        "Real": 350,
+        "ADM": 50,
+        "BigGAN": 50,
+        "GLIDE": 50,
+        "Midjourney": 50,
+        "SD15": 50,
+        "VQDM": 50,
+        "Wukong": 50
+    },
+    "exact_duplicate_check": true,
+    "used_for_training": false,
+    "used_for_calibration": false
+}

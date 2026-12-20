@@ -47,7 +47,7 @@ Under Development
 - [x] Module 07 - Anomaly Detection and Model Training
 - [x] Module 08 - Image Prediction Pipeline
 - [x] Module 09 - Model Evaluation and Comparative Analysis
-- [ ] Module 10 - Generalization and Robustness
+- [x] Module 10 - Generalization and Robustness
 - [ ] Module 11 - Explainable AI
 - [ ] Module 12 - Backend Development
 - [ ] Module 13 - Frontend Development
@@ -263,3 +263,41 @@ results/metrics/evaluation/.
 
 For additional details, see
 [Model Evaluation Documentation](docs/model_evaluation.md).
+
+## Robustness and Cross-Dataset Generalization
+
+VeriVision AI evaluates cross-dataset generalization
+using an independent subset of Tiny-GenImage.
+
+### External Dataset Distribution
+
+| Category | Images |
+|---|---:|
+| Authentic | 350 |
+| Synthetic | 350 |
+| Total | 700 |
+
+The external benchmark includes seven synthetic
+image generators.
+
+### Robustness Evaluation
+
+The system evaluates a fixed subset of 180 test
+images under seven conditions:
+
+- Original image
+- Lossless PNG conversion
+- JPEG compression at quality 95
+- JPEG compression at quality 50
+- Image resizing
+- Gaussian blur
+- Gaussian noise
+
+All evaluations use the frozen feature extraction
+pipeline, trained Isolation Forest model and
+previously calibrated anomaly threshold.
+
+![Robustness Dashboard](results/figures/robustness/robustness_dashboard.png)
+
+For additional information, refer to
+[Robustness Documentation](docs/robustness.md).

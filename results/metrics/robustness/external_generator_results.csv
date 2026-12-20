@@ -1,0 +1,15 @@
+condition,generator,total,detected,detection_rate
+jpeg_95,ADM,50,20,0.4
+jpeg_95,BigGAN,50,23,0.46
+jpeg_95,GLIDE,50,27,0.54
+jpeg_95,Midjourney,50,34,0.68
+jpeg_95,SD15,50,13,0.26
+jpeg_95,VQDM,50,7,0.14
+jpeg_95,Wukong,50,18,0.36
+original,ADM,50,23,0.46
+original,BigGAN,50,20,0.4
+original,GLIDE,50,28,0.56
+original,Midjourney,50,33,0.66
+original,SD15,50,8,0.16
+original,VQDM,50,7,0.14
+original,Wukong,50,17,0.34
