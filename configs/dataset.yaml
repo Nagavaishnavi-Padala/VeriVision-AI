@@ -1,0 +1,34 @@
+dataset:
+  random_seed: 42
+
+  authentic:
+    name: "MS COCO 2017"
+    directory: "data/raw/authentic/coco"
+    source: "https://cocodataset.org/#download"
+    label: 0
+
+  synthetic:
+    name: "Synthbuster"
+    directory: "data/raw/synthetic/synthbuster"
+    source: "https://zenodo.org/records/10066460"
+    label: 1
+
+  split:
+    train_authentic: 3500
+    validation_authentic: 500
+    test_authentic: 1000
+    test_synthetic: 1000
+
+  supported_formats:
+    - ".jpg"
+    - ".jpeg"
+    - ".png"
+    - ".webp"
+
+  output:
+    directory: "data/splits"
+    train: "train.csv"
+    validation: "validation.csv"
+    test: "test.csv"
+    manifest: "dataset_manifest.csv"
+    summary: "dataset_summary.json"

@@ -39,7 +39,7 @@ Under Development
 
 - [x] Module 00 - GitHub Repository Creation
 - [x] Module 01 - Project Environment Setup
-- [ ] Module 02 - Dataset Collection and Organization
+- [x] Module 02: Dataset Collection and Organization
 - [ ] Module 03 - Image Preprocessing
 - [ ] Module 04 - Semantic Feature Extraction
 - [ ] Module 05 - Forensic Feature Extraction
@@ -122,3 +122,26 @@ virtual environments are excluded from GitHub.
 
 These files will be generated or downloaded locally during
 the respective development modules.
+
+## Dataset Overview
+
+VeriVision AI uses 6000 images for its initial
+zero-shot detection experiments.
+
+| Split | Authentic | AI-generated | Total |
+|---|---:|---:|---:|
+| Training | 3500 | 0 | 3500 |
+| Validation | 500 | 0 | 500 |
+| Testing | 1000 | 1000 | 2000 |
+| Total | 5000 | 1000 | 6000 |
+
+### Dataset Distribution
+
+![Dataset Distribution](results/figures/dataset_distribution.png)
+
+### Generator Distribution
+
+![Generator Distribution](results/figures/generator_distribution.png)
+
+For additional information, refer to
+[Dataset Documentation](docs/dataset.md).

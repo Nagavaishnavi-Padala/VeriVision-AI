@@ -1,0 +1,34 @@
+{
+    "random_seed": 42,
+    "total_images": 6000,
+    "authentic_images": 5000,
+    "synthetic_images": 1000,
+    "splits": {
+        "train": {
+            "authentic": 3500,
+            "synthetic": 0,
+            "total": 3500
+        },
+        "validation": {
+            "authentic": 500,
+            "synthetic": 0,
+            "total": 500
+        },
+        "test": {
+            "authentic": 1000,
+            "synthetic": 1000,
+            "total": 2000
+        }
+    },
+    "generator_distribution": {
+        "dalle2": 112,
+        "dalle3": 111,
+        "firefly": 111,
+        "glide": 111,
+        "midjourney-v5": 111,
+        "stable-diffusion-1-3": 111,
+        "stable-diffusion-1-4": 111,
+        "stable-diffusion-2": 111,
+        "stable-diffusion-xl": 111
+    }
+}
