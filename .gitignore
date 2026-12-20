@@ -1,0 +1,50 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Datasets
+data/
+datasets/
+
+# Extracted features
+features_cache/
+*.npy
+*.npz
+
+# Trained models
+artifacts/
+checkpoints/
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.safetensors
+*.onnx
+
+# Temporary files
+uploads/
+temp/
+logs/
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
