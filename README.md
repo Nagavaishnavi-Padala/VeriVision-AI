@@ -46,7 +46,7 @@ Under Development
 - [x] Module 06 - Feature Fusion and Dimensionality Reduction
 - [x] Module 07 - Anomaly Detection and Model Training
 - [x] Module 08 - Image Prediction Pipeline
-- [ ] Module 09 - Model Evaluation
+- [x] Module 09 - Model Evaluation and Comparative Analysis
 - [ ] Module 10 - Generalization and Robustness
 - [ ] Module 11 - Explainable AI
 - [ ] Module 12 - Backend Development
@@ -245,3 +245,21 @@ processing time.
 
 For detailed instructions, refer to
 [Image Prediction Documentation](docs/image_prediction.md).
+
+## Model Evaluation
+
+VeriVision AI is evaluated using a held-out
+benchmark of 2000 authentic and synthetic images.
+
+The evaluation includes semantic-only,
+forensic-only and combined feature comparisons,
+generator-wise analysis, classification metrics
+and controlled JPEG experiments.
+
+![Evaluation Dashboard](results/figures/evaluation/evaluation_dashboard.png)
+
+Actual evaluation metrics are available in
+results/metrics/evaluation/.
+
+For additional details, see
+[Model Evaluation Documentation](docs/model_evaluation.md).

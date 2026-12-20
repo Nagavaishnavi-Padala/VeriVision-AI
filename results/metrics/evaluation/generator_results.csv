@@ -1,0 +1,28 @@
+model,generator,total_images,detected_images,missed_images,detection_rate
+Semantic-only,dalle2,112,38,74,0.3392857142857143
+Semantic-only,dalle3,111,59,52,0.5315315315315315
+Semantic-only,firefly,111,53,58,0.4774774774774775
+Semantic-only,glide,111,38,73,0.34234234234234234
+Semantic-only,midjourney-v5,111,41,70,0.36936936936936937
+Semantic-only,stable-diffusion-1-3,111,44,67,0.3963963963963964
+Semantic-only,stable-diffusion-1-4,111,38,73,0.34234234234234234
+Semantic-only,stable-diffusion-2,111,39,72,0.35135135135135137
+Semantic-only,stable-diffusion-xl,111,59,52,0.5315315315315315
+Forensic-only,dalle2,112,17,95,0.15178571428571427
+Forensic-only,dalle3,111,14,97,0.12612612612612611
+Forensic-only,firefly,111,4,107,0.036036036036036036
+Forensic-only,glide,111,36,75,0.32432432432432434
+Forensic-only,midjourney-v5,111,10,101,0.09009009009009009
+Forensic-only,stable-diffusion-1-3,111,3,108,0.02702702702702703
+Forensic-only,stable-diffusion-1-4,111,4,107,0.036036036036036036
+Forensic-only,stable-diffusion-2,111,6,105,0.05405405405405406
+Forensic-only,stable-diffusion-xl,111,9,102,0.08108108108108109
+Proposed fusion,dalle2,112,30,82,0.26785714285714285
+Proposed fusion,dalle3,111,31,80,0.27927927927927926
+Proposed fusion,firefly,111,32,79,0.2882882882882883
+Proposed fusion,glide,111,50,61,0.45045045045045046
+Proposed fusion,midjourney-v5,111,24,87,0.21621621621621623
+Proposed fusion,stable-diffusion-1-3,111,16,95,0.14414414414414414
+Proposed fusion,stable-diffusion-1-4,111,25,86,0.22522522522522523
+Proposed fusion,stable-diffusion-2,111,13,98,0.11711711711711711
+Proposed fusion,stable-diffusion-xl,111,21,90,0.1891891891891892
