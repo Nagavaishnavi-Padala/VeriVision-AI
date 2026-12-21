@@ -49,7 +49,7 @@ Under Development
 - [x] Module 09 - Model Evaluation and Comparative Analysis
 - [x] Module 10 - Generalization and Robustness
 - [x] Module 11 - Explainable AI
-- [ ] Module 12 - Backend Development
+- [x] Module 12 - Backend Development
 - [ ] Module 13 - Frontend Development
 - [ ] Module 14 - System Integration and Testing
 - [ ] Module 15 - Deployment and Documentation
@@ -329,3 +329,31 @@ providing definitive evidence of AI generation.
 
 For additional information, refer to
 [Explainability Documentation](docs/explainability.md).
+
+## Backend Development
+
+VeriVision AI provides a REST API using FastAPI
+and Uvicorn.
+
+The backend supports validated image uploads,
+model predictions, forensic explanations,
+structured responses and error handling.
+
+### Start the Backend
+
+    python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000
+
+### API Documentation
+
+http://127.0.0.1:8000/docs
+
+### Available Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /api/health | Model status |
+| POST | /api/predict | Image prediction |
+| POST | /api/explain | Image explanation |
+
+For additional information, refer to
+[Backend Documentation](docs/backend.md).

@@ -1,0 +1,20 @@
+application:
+  name: VeriVision AI
+  version: "1.0.0"
+
+server:
+  host: "127.0.0.1"
+  port: 8000
+
+upload:
+  max_size_mb: 10
+  min_dimension: 32
+  max_pixels: 40000000
+  allowed_formats:
+    - JPEG
+    - PNG
+    - WEBP
+
+paths:
+  work_directory: artifacts/backend
+  explanation_config: configs/explainability.yaml

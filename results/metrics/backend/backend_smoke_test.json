@@ -1,0 +1,255 @@
+{
+    "health": {
+        "status": "healthy",
+        "model_ready": true,
+        "threshold": 0.4619608552243838,
+        "version": "1.0.0"
+    },
+    "predictions": [
+        {
+            "prediction_label": 1,
+            "prediction": "Potentially AI-generated",
+            "anomaly_score": 0.4621750915732497,
+            "threshold": 0.4619608552243838,
+            "threshold_margin": 0.00021423634886591492,
+            "image": {
+                "filename": "000000001296.jpg",
+                "format": "JPEG",
+                "width": 427,
+                "height": 640,
+                "file_size_bytes": 204829
+            },
+            "processing_time_seconds": 0.1227,
+            "disclaimer": "Anomaly-based assessment only. This result is not definitive proof of AI generation or image authenticity.",
+            "sample_type": "authentic",
+            "ground_truth_label": 0
+        },
+        {
+            "prediction_label": 1,
+            "prediction": "Potentially AI-generated",
+            "anomaly_score": 0.47538735328716103,
+            "threshold": 0.4619608552243838,
+            "threshold_margin": 0.013426498062777237,
+            "image": {
+                "filename": "r00679daet.png",
+                "format": "PNG",
+                "width": 1024,
+                "height": 1024,
+                "file_size_bytes": 3147977
+            },
+            "processing_time_seconds": 0.181,
+            "disclaimer": "Anomaly-based assessment only. This result is not definitive proof of AI generation or image authenticity.",
+            "sample_type": "synthetic",
+            "ground_truth_label": 1
+        }
+    ],
+    "explanation": {
+        "prediction_label": 1,
+        "prediction": "Potentially AI-generated",
+        "anomaly_score": 0.47538735328716103,
+        "threshold": 0.4619608552243838,
+        "threshold_margin": 0.013426498062777237,
+        "image": {
+            "filename": "r00679daet.png",
+            "format": "PNG",
+            "width": 1024,
+            "height": 1024,
+            "file_size_bytes": 3147977
+        },
+        "explanation": {
+            "image_name": "r00679daet.png",
+            "prediction": "Potentially AI-generated",
+            "anomaly_score": 0.47538735328716103,
+            "threshold": 0.4619608552243838,
+            "reference_score": 0.47538735328716103,
+            "reference_width": 1024,
+            "reference_height": 1024,
+            "reference_format": "PNG",
+            "occlusion_grid_size": 3,
+            "patch_grid_size": 8,
+            "noise_residual_rms": 3.360076665878296,
+            "patch_energy": [
+                [
+                    0.9389961957931519,
+                    0.9481813311576843,
+                    0.9740279316902161,
+                    1.176630973815918,
+                    1.14241623878479,
+                    1.1461232900619507,
+                    1.2168455123901367,
+                    1.2341029644012451
+                ],
+                [
+                    0.9813942909240723,
+                    2.9666521549224854,
+                    3.822660207748413,
+                    4.523329734802246,
+                    1.1367120742797852,
+                    1.2291473150253296,
+                    1.258467435836792,
+                    1.3547874689102173
+                ],
+                [
+                    6.277498245239258,
+                    4.969615936279297,
+                    4.243050575256348,
+                    4.361082553863525,
+                    1.1342394351959229,
+                    1.295320987701416,
+                    1.407659888267517,
+                    1.4902433156967163
+                ],
+                [
+                    2.860783576965332,
+                    5.252074718475342,
+                    5.556802272796631,
+                    6.229198932647705,
+                    4.604884147644043,
+                    1.4176836013793945,
+                    1.5440315008163452,
+                    1.534335970878601
+                ],
+                [
+                    5.560585021972656,
+                    4.945658206939697,
+                    5.573007106781006,
+                    4.433908462524414,
+                    4.758800029754639,
+                    1.5739812850952148,
+                    1.631784200668335,
+                    1.6049126386642456
+                ],
+                [
+                    4.860976219177246,
+                    2.2048141956329346,
+                    3.8200409412384033,
+                    4.492221355438232,
+                    3.324032783508301,
+                    1.758715033531189,
+                    1.754789113998413,
+                    1.6917625665664673
+                ],
+                [
+                    4.739928245544434,
+                    4.747011661529541,
+                    3.823059558868408,
+                    4.607341766357422,
+                    2.246878147125244,
+                    1.6435984373092651,
+                    1.52475905418396,
+                    1.2950618267059326
+                ],
+                [
+                    6.8515801429748535,
+                    4.819970607757568,
+                    1.6318963766098022,
+                    3.739340305328369,
+                    2.7146835327148438,
+                    1.9989469051361084,
+                    2.0348525047302246,
+                    2.3119587898254395
+                ]
+            ],
+            "regions": [
+                {
+                    "row": 0,
+                    "column": 0,
+                    "x1": 0,
+                    "y1": 0,
+                    "x2": 341,
+                    "y2": 341,
+                    "masked_score": 0.46967130132202906,
+                    "score_change": 0.005716051965131974
+                },
+                {
+                    "row": 0,
+                    "column": 1,
+                    "x1": 341,
+                    "y1": 0,
+                    "x2": 682,
+                    "y2": 341,
+                    "masked_score": 0.4640730284898744,
+                    "score_change": 0.011314324797286612
+                },
+                {
+                    "row": 0,
+                    "column": 2,
+                    "x1": 682,
+                    "y1": 0,
+                    "x2": 1024,
+                    "y2": 341,
+                    "masked_score": 0.48048210739485014,
+                    "score_change": -0.0050947541076891145
+                },
+                {
+                    "row": 1,
+                    "column": 0,
+                    "x1": 0,
+                    "y1": 341,
+                    "x2": 341,
+                    "y2": 682,
+                    "masked_score": 0.47098570051794236,
+                    "score_change": 0.004401652769218667
+                },
+                {
+                    "row": 1,
+                    "column": 1,
+                    "x1": 341,
+                    "y1": 341,
+                    "x2": 682,
+                    "y2": 682,
+                    "masked_score": 0.48724334188734975,
+                    "score_change": -0.011855988600188716
+                },
+                {
+                    "row": 1,
+                    "column": 2,
+                    "x1": 682,
+                    "y1": 341,
+                    "x2": 1024,
+                    "y2": 682,
+                    "masked_score": 0.46854803817866003,
+                    "score_change": 0.0068393151085009984
+                },
+                {
+                    "row": 2,
+                    "column": 0,
+                    "x1": 0,
+                    "y1": 682,
+                    "x2": 341,
+                    "y2": 1024,
+                    "masked_score": 0.4771720843804546,
+                    "score_change": -0.001784731093293579
+                },
+                {
+                    "row": 2,
+                    "column": 1,
+                    "x1": 341,
+                    "y1": 682,
+                    "x2": 682,
+                    "y2": 1024,
+                    "masked_score": 0.47129814898079586,
+                    "score_change": 0.004089204306365168
+                },
+                {
+                    "row": 2,
+                    "column": 2,
+                    "x1": 682,
+                    "y1": 682,
+                    "x2": 1024,
+                    "y2": 1024,
+                    "masked_score": 0.4864408205475093,
+                    "score_change": -0.011053467260348282
+                }
+            ],
+            "feature_analysis": null,
+            "model_retrained": false,
+            "interpretation": "Diagnostic visualizations and perturbation sensitivity, not proof of synthetic origin or pixel-level manipulation.",
+            "processing_time_seconds": 5.563
+        },
+        "explanation_image_media_type": "image/png",
+        "processing_time_seconds": 5.563,
+        "disclaimer": "Anomaly-based assessment only. This result is not definitive proof of AI generation or image authenticity."
+    },
+    "invalid_image_status": 400
+}
