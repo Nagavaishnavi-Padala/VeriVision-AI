@@ -1,0 +1,40 @@
+project:
+  name: VeriVision AI
+  tagline: Beyond the Visible
+  version: "1.0.0"
+  release_type: Academic Prototype
+
+runtime:
+  python_version: "3.11.9"
+  operating_system: Windows
+  device: auto
+  host: "127.0.0.1"
+  port: 8000
+  workers: 1
+
+model:
+  semantic_model: facebook/dinov2-small
+  semantic_dimensions: 384
+  forensic_dimensions: 72
+  fused_dimensions: 284
+  detector: Isolation Forest
+  training_protocol: authentic_only
+  threshold: 0.4619608552243838
+
+application:
+  frontend: HTML CSS JavaScript
+  backend: FastAPI
+  server: Uvicorn
+  maximum_upload_mb: 10
+
+routes:
+  website: /app/
+  documentation: /docs
+  health: /api/health
+  prediction: /api/predict
+  explanation: /api/explain
+
+deployment:
+  mode: local
+  public_access: false
+  model_retraining_required: false

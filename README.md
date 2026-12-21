@@ -52,7 +52,7 @@ Under Development
 - [x] Module 12 - Backend Development
 - [x] Module 13 - Frontend Development
 - [x] Module 14 - System Integration and Testing
-- [ ] Module 15 - Deployment and Documentation
+- [x] Module 15 - Deployment and Final Documentation
 
 ## Institution
 
@@ -407,3 +407,61 @@ measurements and model artifact integrity.
 
 For further details, refer to
 [System Integration Documentation](docs/integration.md).
+
+## Release v1.0.0
+
+VeriVision AI is a complete academic prototype
+for zero-shot, anomaly-based image authentication.
+
+The system combines semantic and forensic features
+with authentic-only anomaly detector training.
+
+### Quick Start
+
+On the original Windows development environment,
+double-click:
+
+    start_verivision.bat
+
+Alternatively:
+
+    python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000
+
+Website:
+
+http://127.0.0.1:8000/app/
+
+### Project Documentation
+
+- [System Architecture](docs/architecture.md)
+- [Deployment Guide](docs/deployment.md)
+- [User Manual](docs/user_manual.md)
+- [Troubleshooting Guide](docs/troubleshooting.md)
+- [Final Experimental Results](docs/final_results.md)
+- [Backend Documentation](docs/backend.md)
+- [Frontend Documentation](docs/frontend.md)
+- [System Integration](docs/integration.md)
+
+### Release Verification
+
+    python -m scripts.verify_release
+    python -m pytest tests -v
+
+### Research Disclaimer
+
+VeriVision AI is an academic research prototype.
+
+Anomaly scores are not calibrated probabilities
+of AI generation.
+
+The system has limitations in detection accuracy,
+cross-dataset generalization and robustness.
+
+Predictions must not be treated as definitive
+evidence of image authenticity.
+
+### Project Status
+
+All 16 development modules implemented.
+
+Version: 1.0.0
