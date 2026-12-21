@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="VeriVision AI - Zero-shot image authentication and digital image forensics.">
+
+    <title>VeriVision AI | Image Authentication</title>
+
+    <link rel="stylesheet"
+          href="/app/css/style.css">
+
+    <script src="/app/js/app.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="header-content">
+
+        <a href="#home" class="brand">
+            VeriVision<span> AI</span>
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#analyze">Analyze</a>
+            <a href="#methodology">Methodology</a>
+            <a href="#research">Research</a>
+        </nav>
+
+        <div id="connection-status"
+             class="connection-status"
+             role="status">
+            <span class="status-dot"></span>
+            <span id="connection-text">Connecting...</span>
+        </div>
+
+    </div>
+</header>
+
+<main id="home">
+
+    <section class="hero container">
+
+        <div class="hero-copy">
+
+            <p class="eyebrow">DIGITAL IMAGE FORENSICS</p>
+
+            <h1>Beyond the visible.<br>
+                <span>Intelligent image authentication.</span>
+            </h1>
+
+            <p class="hero-description">
+                Analyze images using semantic intelligence
+                and forensic evidence with a zero-shot,
+                anomaly-based detection system.
+            </p>
+
+            <a href="#analyze" class="button primary">
+                Analyze an image
+            </a>
+
+        </div>
+
+        <div class="hero-details">
+            <div>
+                <span class="detail-value">DINOv2</span>
+                <span class="detail-label">
+                    Semantic intelligence
+                </span>
+            </div>
+            <div>
+                <span class="detail-value">72</span>
+                <span class="detail-label">
+                    Forensic features
+                </span>
+            </div>
+            <div>
+                <span class="detail-value">Zero-shot</span>
+                <span class="detail-label">
+                    Authentic-only detector training
+                </span>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="analyze" class="container section">
+
+        <div class="section-heading">
+            <h2>Image analysis</h2>
+            <p>Upload an image to inspect its authenticity.</p>
+        </div>
+
+        <div class="workspace">
+
+            <article class="panel upload-panel">
+
+                <h3>Upload image</h3>
+
+                <div id="drop-zone" class="drop-zone">
+
+                    <div id="upload-placeholder">
+
+                        <div class="upload-symbol"
+                             aria-hidden="true">
+                            ↑
+                        </div>
+
+                        <h4>Drag and drop an image</h4>
+
+                        <p>JPEG, PNG or WebP · Up to 10 MiB</p>
+
+                        <button id="browse-button"
+                                class="button secondary"
+                                type="button">
+                            Browse files
+                        </button>
+
+                    </div>
+
+                    <img id="image-preview"
+                         alt="Selected image preview"
+                         hidden>
+
+                </div>
+
+                <input id="file-input"
+                       type="file"
+                       accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp"
+                       hidden>
+
+                <div id="file-information"
+                     class="file-information"
+                     hidden>
+
+                    <div>
+                        <strong id="file-name"></strong>
+                        <p id="file-size"></p>
+                    </div>
+
+                    <button id="clear-button"
+                            class="button small secondary"
+                            type="button">
+                        Remove
+                    </button>
+
+                </div>
+
+                <div class="actions">
+
+                    <button id="predict-button"
+                            class="button primary"
+                            type="button"
+                            disabled>
+                        Analyze image
+                    </button>
+
+                    <button id="explain-button"
+                            class="button secondary"
+                            type="button"
+                            disabled>
+                        Analyze with explanation
+                    </button>
+
+                </div>
+
+                <p id="error-message"
+                   class="error-message"
+                   role="alert"
+                   hidden>
+                </p>
+
+                <div id="loading-state"
+                     class="loading-state"
+                     role="status"
+                     hidden>
+
+                    <span class="spinner"></span>
+
+                    <span id="loading-message">
+                        Analyzing image...
+                    </span>
+
+                </div>
+
+                <p class="privacy-note">
+                    Your image is processed by the local backend.
+                    Temporary uploads are removed after normal processing.
+                </p>
+
+            </article>
+
+            <article id="results-panel"
+                     class="panel results-panel">
+
+                <h3>Analysis results</h3>
+
+                <div id="result-placeholder"
+                     class="result-placeholder">
+                    <p>Your analysis results will appear here.</p>
+                </div>
+
+                <div id="result-content" hidden>
+
+                    <div id="prediction-box"
+                         class="prediction-box">
+
+                        <span class="field-label">
+                            Authentication assessment
+                        </span>
+
+                        <h2 id="prediction-text">—</h2>
+
+                    </div>
+
+                    <div class="metrics-grid">
+
+                        <div class="metric">
+                            <span>Anomaly score</span>
+                            <strong id="anomaly-score">—</strong>
+                        </div>
+
+                        <div class="metric">
+                            <span>Detection threshold</span>
+                            <strong id="threshold-score">—</strong>
+                        </div>
+
+                        <div class="metric">
+                            <span>Threshold margin</span>
+                            <strong id="threshold-margin">—</strong>
+                        </div>
+
+                        <div class="metric">
+                            <span>Processing time</span>
+                            <strong id="processing-time">—</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="score-visualization">
+
+                        <h4>Anomaly score comparison</h4>
+
+                        <div class="score-track">
+
+                            <div id="score-marker"
+                                 class="score-marker"
+                                 aria-label="Anomaly score marker">
+                            </div>
+
+                            <div id="threshold-marker"
+                                 class="threshold-marker"
+                                 aria-label="Detection threshold marker">
+                            </div>
+
+                        </div>
+
+                        <div class="scale-labels">
+                            <span>0.0</span>
+                            <span>0.5</span>
+                            <span>1.0</span>
+                        </div>
+
+                        <div class="score-legend">
+                            <span class="legend-score">
+                                Anomaly score
+                            </span>
+                            <span class="legend-threshold">
+                                Detection threshold
+                            </span>
+                        </div>
+
+                        <p class="note">
+                            Raw anomaly score, not a probability.
+                        </p>
+
+                    </div>
+
+                    <h4>Image information</h4>
+
+                    <dl class="metadata">
+                        <dt>Filename</dt>
+                        <dd id="result-filename">—</dd>
+
+                        <dt>Format</dt>
+                        <dd id="result-format">—</dd>
+
+                        <dt>Resolution</dt>
+                        <dd id="result-resolution">—</dd>
+
+                        <dt>File size</dt>
+                        <dd id="result-size">—</dd>
+                    </dl>
+
+                    <button id="download-report"
+                            class="button secondary full-width"
+                            type="button">
+                        Download analysis report
+                    </button>
+
+                    <p id="disclaimer"
+                       class="disclaimer">
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <article id="explanation-panel"
+                 class="panel explanation-panel"
+                 hidden>
+
+            <div class="explanation-header">
+
+                <div>
+                    <h3>Forensic explanation</h3>
+                    <p>Image characteristics and model sensitivity.</p>
+                </div>
+
+                <button id="download-heatmap"
+                        class="button secondary"
+                        type="button">
+                    Download dashboard
+                </button>
+
+            </div>
+
+            <img id="explanation-image"
+                 alt="Forensic image analysis dashboard">
+
+            <p class="disclaimer">
+                Highlighted regions describe residual energy
+                and model sensitivity. They are not definitive
+                evidence of AI-generated or manipulated regions.
+            </p>
+
+        </article>
+
+    </section>
+
+    <section id="methodology"
+             class="container section">
+
+        <div class="section-heading">
+            <h2>How VeriVision works</h2>
+
+            <p>
+                Semantic and forensic analysis with
+                authentic-only anomaly detector training.
+            </p>
+        </div>
+
+        <div class="method-grid">
+
+            <article class="panel method-card">
+                <h3>Semantic intelligence</h3>
+                <p>
+                    A frozen DINOv2 Vision Transformer
+                    extracts 384-dimensional visual embeddings.
+                </p>
+            </article>
+
+            <article class="panel method-card">
+                <h3>Forensic analysis</h3>
+                <p>
+                    FFT, DCT, noise residuals, compression
+                    statistics and texture analysis form
+                    a 72-dimensional forensic representation.
+                </p>
+            </article>
+
+            <article class="panel method-card">
+                <h3>Feature fusion</h3>
+                <p>
+                    Normalization, feature group balancing
+                    and PCA produce a 284-dimensional
+                    fused representation.
+                </p>
+            </article>
+
+            <article class="panel method-card">
+                <h3>Anomaly detection</h3>
+                <p>
+                    An Isolation Forest trained exclusively
+                    on authentic images estimates deviations
+                    from the learned authentic distribution.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <section id="research" class="container section">
+
+        <div class="section-heading">
+            <h2>Research performance</h2>
+
+            <p>
+                Measured results from the held-out
+                COCO–Synthbuster benchmark.
+            </p>
+        </div>
+
+        <article class="panel">
+
+            <div class="research-stats">
+
+                <div>
+                    <strong>6,000</strong>
+                    <span>Initial dataset images</span>
+                </div>
+
+                <div>
+                    <strong>2,000</strong>
+                    <span>Held-out test images</span>
+                </div>
+
+                <div>
+                    <strong>700</strong>
+                    <span>External benchmark images</span>
+                </div>
+
+            </div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Model</th>
+                            <th>Accuracy</th>
+                            <th>Recall</th>
+                            <th>ROC-AUC</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                        <tr>
+                            <td>Semantic only</td>
+                            <td>67.60%</td>
+                            <td>40.90%</td>
+                            <td>87.50%</td>
+                        </tr>
+
+                        <tr>
+                            <td>Forensic only</td>
+                            <td>52.60%</td>
+                            <td>10.30%</td>
+                            <td>60.87%</td>
+                        </tr>
+
+                        <tr class="fusion-row">
+                            <td>Proposed fusion</td>
+                            <td>59.25%</td>
+                            <td>24.20%</td>
+                            <td>80.46%</td>
+                        </tr>
+
+                    </tbody>
+                </table>
+
+            </div>
+
+            <p class="research-note">
+                The fused model obtained 57.14% accuracy
+                and 58.61% ROC-AUC on the independent
+                Tiny-GenImage subset. These results reflect
+                limitations in cross-dataset generalization.
+                The semantic-only baseline currently performs
+                better than the fused model on the initial benchmark.
+            </p>
+
+        </article>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+
+    <div class="container footer-content">
+
+        <div>
+            <strong>VeriVision AI</strong>
+            <p>Beyond the Visible</p>
+        </div>
+
+        <div>
+            Department of Computer Science and Engineering
+            <br>
+            Vardhaman College of Engineering
+        </div>
+
+        <a href="https://github.com/Nagavaishnavi-Padala/VeriVision-AI"
+           target="_blank"
+           rel="noopener noreferrer">
+            GitHub repository
+        </a>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

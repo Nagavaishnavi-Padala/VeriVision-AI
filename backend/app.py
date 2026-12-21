@@ -4,6 +4,7 @@ import threading
 
 from contextlib import asynccontextmanager
 from pathlib import Path
+from fastapi.staticfiles import StaticFiles
 
 import yaml
 
@@ -295,6 +296,17 @@ def create_app(
             file,
             explain=True
         )
+
+    frontend_directory = ROOT / "frontend"
+
+    app.mount(
+        "/app",
+        StaticFiles(
+            directory=str(frontend_directory),
+            html=True
+        ),
+        name="frontend"
+    )
 
     return app
 

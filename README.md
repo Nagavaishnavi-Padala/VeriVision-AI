@@ -50,7 +50,7 @@ Under Development
 - [x] Module 10 - Generalization and Robustness
 - [x] Module 11 - Explainable AI
 - [x] Module 12 - Backend Development
-- [ ] Module 13 - Frontend Development
+- [x] Module 13 - Frontend Development
 - [ ] Module 14 - System Integration and Testing
 - [ ] Module 15 - Deployment and Documentation
 
@@ -357,3 +357,28 @@ http://127.0.0.1:8000/docs
 
 For additional information, refer to
 [Backend Documentation](docs/backend.md).
+
+## Frontend Website
+
+VeriVision AI provides a responsive web interface
+using HTML, CSS and JavaScript.
+
+The interface integrates with the FastAPI backend
+and supports image uploads, authentication results,
+anomaly scores, forensic explanations and
+downloadable analysis reports.
+
+### Run VeriVision AI
+
+    python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000
+
+### Website
+
+http://127.0.0.1:8000/app/
+
+### API Documentation
+
+http://127.0.0.1:8000/docs
+
+For additional information, refer to
+[Frontend Documentation](docs/frontend.md).
