@@ -1,0 +1,228 @@
+{
+    "system": {
+        "platform": "Windows-10-10.0.26300-SP0",
+        "python": "3.11.9",
+        "cpu_cores": 16,
+        "total_ram_gb": 15.69
+    },
+    "checks": {
+        "frontend_available": true,
+        "backend_healthy": true,
+        "prediction_consistency": true,
+        "image_formats": true,
+        "explainability": true,
+        "invalid_inputs": true,
+        "artifact_access_blocked": true,
+        "temporary_cleanup": true,
+        "model_integrity": true
+    },
+    "prediction_consistency": [
+        {
+            "image": "000000000724.jpg",
+            "ground_truth": 0,
+            "direct_score": 0.4109129697106391,
+            "api_score": 0.4109129697106391,
+            "absolute_difference": 0.0,
+            "prediction_label": 0,
+            "consistent": true,
+            "response_time_seconds": 0.1066
+        },
+        {
+            "image": "000000000776.jpg",
+            "ground_truth": 0,
+            "direct_score": 0.432895622609384,
+            "api_score": 0.432895622609384,
+            "absolute_difference": 0.0,
+            "prediction_label": 0,
+            "consistent": true,
+            "response_time_seconds": 0.081
+        },
+        {
+            "image": "000000001000.jpg",
+            "ground_truth": 0,
+            "direct_score": 0.44031677606283703,
+            "api_score": 0.44031677606283703,
+            "absolute_difference": 0.0,
+            "prediction_label": 0,
+            "consistent": true,
+            "response_time_seconds": 0.0767
+        },
+        {
+            "image": "000000001425.jpg",
+            "ground_truth": 0,
+            "direct_score": 0.4470975709486521,
+            "api_score": 0.4470975709486521,
+            "absolute_difference": 0.0,
+            "prediction_label": 0,
+            "consistent": true,
+            "response_time_seconds": 0.067
+        },
+        {
+            "image": "000000001584.jpg",
+            "ground_truth": 0,
+            "direct_score": 0.4271990711017159,
+            "api_score": 0.4271990711017159,
+            "absolute_difference": 0.0,
+            "prediction_label": 0,
+            "consistent": true,
+            "response_time_seconds": 0.0703
+        },
+        {
+            "image": "r00679daet.png",
+            "ground_truth": 1,
+            "direct_score": 0.47538735328716103,
+            "api_score": 0.47538735328716103,
+            "absolute_difference": 0.0,
+            "prediction_label": 1,
+            "consistent": true,
+            "response_time_seconds": 0.1887
+        },
+        {
+            "image": "r01170470t.png",
+            "ground_truth": 1,
+            "direct_score": 0.45993286627718155,
+            "api_score": 0.45993286627718155,
+            "absolute_difference": 0.0,
+            "prediction_label": 0,
+            "consistent": true,
+            "response_time_seconds": 0.1865
+        },
+        {
+            "image": "r01292fd8t.png",
+            "ground_truth": 1,
+            "direct_score": 0.47927002501514754,
+            "api_score": 0.47927002501514754,
+            "absolute_difference": 0.0,
+            "prediction_label": 1,
+            "consistent": true,
+            "response_time_seconds": 0.1758
+        },
+        {
+            "image": "r0141f0c9t.png",
+            "ground_truth": 1,
+            "direct_score": 0.43589363277315074,
+            "api_score": 0.43589363277315074,
+            "absolute_difference": 0.0,
+            "prediction_label": 0,
+            "consistent": true,
+            "response_time_seconds": 0.2356
+        },
+        {
+            "image": "r0149a21ct.png",
+            "ground_truth": 1,
+            "direct_score": 0.44916514801036533,
+            "api_score": 0.44916514801036533,
+            "absolute_difference": 0.0,
+            "prediction_label": 0,
+            "consistent": true,
+            "response_time_seconds": 0.2116
+        }
+    ],
+    "format_tests": [
+        {
+            "format": "JPEG",
+            "status": "passed",
+            "anomaly_score": 0.4260182386323884,
+            "response_time_seconds": 0.1031
+        },
+        {
+            "format": "PNG",
+            "status": "passed",
+            "anomaly_score": 0.4109129697106391,
+            "response_time_seconds": 0.0939
+        },
+        {
+            "format": "WEBP",
+            "status": "passed",
+            "anomaly_score": 0.4236198647851632,
+            "response_time_seconds": 0.1105
+        }
+    ],
+    "error_tests": [
+        {
+            "case": "empty_file",
+            "expected_status": 400,
+            "actual_status": 400,
+            "passed": true
+        },
+        {
+            "case": "corrupted_image",
+            "expected_status": 400,
+            "actual_status": 400,
+            "passed": true
+        },
+        {
+            "case": "unsupported_document",
+            "expected_status": 400,
+            "actual_status": 400,
+            "passed": true
+        },
+        {
+            "case": "oversized_file",
+            "expected_status": 413,
+            "actual_status": 413,
+            "passed": true
+        },
+        {
+            "case": "missing_file",
+            "expected_status": 422,
+            "actual_status": 422,
+            "passed": true
+        }
+    ],
+    "performance": {
+        "model_loading_seconds": 2.3175,
+        "explanation_seconds": 4.9856,
+        "sample_count": 10,
+        "mean_prediction_seconds": 0.14,
+        "median_prediction_seconds": 0.1412,
+        "minimum_prediction_seconds": 0.067,
+        "maximum_prediction_seconds": 0.2356
+    },
+    "resources": {
+        "before_loading": {
+            "process_ram_mb": 711.07,
+            "system_ram_percent": 90.2,
+            "system_cpu_percent": 9.3,
+            "cuda_available": true,
+            "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+            "gpu_allocated_mb": 0.0,
+            "gpu_reserved_mb": 0.0,
+            "gpu_peak_allocated_mb": 0.0
+        },
+        "after_loading": {
+            "process_ram_mb": 890.87,
+            "system_ram_percent": 91.8,
+            "system_cpu_percent": 30.0,
+            "cuda_available": true,
+            "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+            "gpu_allocated_mb": 84.14,
+            "gpu_reserved_mb": 114.0,
+            "gpu_peak_allocated_mb": 84.14
+        },
+        "after_inference": {
+            "process_ram_mb": 1165.39,
+            "system_ram_percent": 92.9,
+            "system_cpu_percent": 32.3,
+            "cuda_available": true,
+            "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+            "gpu_allocated_mb": 102.39,
+            "gpu_reserved_mb": 120.0,
+            "gpu_peak_allocated_mb": 108.47
+        }
+    },
+    "artifact_integrity": {
+        "before": {
+            "artifacts\\anomaly\\isolation_forest.joblib": "dabd0782a0da5f10d1c95a725ba5e10300cfb061ef7148a79e7961290637ff6e",
+            "artifacts\\fusion\\fusion_pipeline.joblib": "485df83b5c3995e2acb67fb70a5bca250ae5082ee452434ce2412f2ba2acd54e"
+        },
+        "after": {
+            "artifacts\\anomaly\\isolation_forest.joblib": "dabd0782a0da5f10d1c95a725ba5e10300cfb061ef7148a79e7961290637ff6e",
+            "artifacts\\fusion\\fusion_pipeline.joblib": "485df83b5c3995e2acb67fb70a5bca250ae5082ee452434ce2412f2ba2acd54e"
+        },
+        "unchanged": true
+    },
+    "threshold": 0.4619608552243838,
+    "model_retrained": false,
+    "all_checks_passed": true
+}

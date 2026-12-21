@@ -1,0 +1,6 @@
+case,expected_status,actual_status,passed
+empty_file,400,400,True
+corrupted_image,400,400,True
+unsupported_document,400,400,True
+oversized_file,413,413,True
+missing_file,422,422,True

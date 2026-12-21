@@ -51,7 +51,7 @@ Under Development
 - [x] Module 11 - Explainable AI
 - [x] Module 12 - Backend Development
 - [x] Module 13 - Frontend Development
-- [ ] Module 14 - System Integration and Testing
+- [x] Module 14 - System Integration and Testing
 - [ ] Module 15 - Deployment and Documentation
 
 ## Institution
@@ -382,3 +382,28 @@ http://127.0.0.1:8000/docs
 
 For additional information, refer to
 [Frontend Documentation](docs/frontend.md).
+
+## System Integration and Testing
+
+The complete VeriVision AI pipeline is tested
+for consistency between direct model inference
+and backend API predictions.
+
+Integration testing covers image formats,
+explainability, invalid inputs, resource
+measurements and model artifact integrity.
+
+### Integration Dashboard
+
+![System Integration Dashboard](results/figures/integration/integration_dashboard.png)
+
+### Run Integration Tests
+
+    python -m scripts.check_system_integration
+
+    python -m scripts.visualize_integration
+
+    python -m pytest tests -v
+
+For further details, refer to
+[System Integration Documentation](docs/integration.md).
