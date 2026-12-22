@@ -57,7 +57,7 @@ Under Development
 ## Phase 2 - Model Optimization
 
 - [x] Module 16 - Real-World Diagnostic Evaluation
-- [ ] Module 17 - Feature-Level Investigation
+- [x] Module 17 - Feature-Level Investigation
 - [ ] Module 18 - Authentic Dataset Expansion and Augmentation
 - [ ] Module 19 - Feature and Fusion Optimization
 - [ ] Module 20 - Model Retraining and Calibration
@@ -492,3 +492,17 @@ evidence of image authenticity.
 All 16 development modules implemented.
 
 Version: 1.0.0
+
+### Feature-Level Investigation
+
+The existing detector is investigated using semantic-only,
+forensic-only and fused feature configurations.
+
+Controlled transformations measure the effects of
+compression, resizing, blur and noise on authentic
+photographs.
+
+![Feature Analysis Dashboard](results/figures/feature_analysis/feature_analysis_dashboard.png)
+
+Detailed results are available in
+[Module 17 Documentation](docs/feature_analysis.md).

@@ -1,0 +1,9 @@
+feature_group,category,mean_absolute_z_score
+Semantic,authentic/original,0.7710238695144653
+Semantic,authentic/whatsapp,0.7581237554550171
+Semantic,authentic/general,0.7830445170402527
+Semantic,synthetic/chatgpt,0.8293590545654297
+Forensic,authentic/original,1.0896862745285034
+Forensic,authentic/whatsapp,1.4429986476898193
+Forensic,authentic/general,1.0201976299285889
+Forensic,synthetic/chatgpt,0.7329578995704651

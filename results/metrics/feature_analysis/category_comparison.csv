@@ -1,0 +1,13 @@
+model,category,images,accuracy,mean_anomaly_score
+Semantic-only,authentic/original,8,0.875,0.44020829330937483
+Semantic-only,authentic/whatsapp,9,1.0,0.438338693992136
+Semantic-only,authentic/general,8,0.75,0.4458947154322097
+Semantic-only,synthetic/chatgpt,7,0.7142857142857143,0.46377043134127216
+Forensic-only,authentic/original,8,0.75,0.4953485144910921
+Forensic-only,authentic/whatsapp,9,0.1111111111111111,0.5440308989379616
+Forensic-only,authentic/general,8,0.5,0.47573253979093233
+Forensic-only,synthetic/chatgpt,7,0.0,0.43451634709835124
+Existing fusion,authentic/original,8,0.5,0.4704239519438754
+Existing fusion,authentic/whatsapp,9,0.2222222222222222,0.47925254387148464
+Existing fusion,authentic/general,8,0.625,0.4609030832300221
+Existing fusion,synthetic/chatgpt,7,0.7142857142857143,0.4718400235900368
