@@ -14,7 +14,7 @@ detecting potentially AI-generated images.
 ## Input Validation
 
 - File existence verification.
-- Maximum file size: 10 MiB.
+- Maximum file size: 25 MiB.
 - Maximum pixel count: 40 million.
 - Minimum image dimension: 32 pixels.
 - Image integrity verification.

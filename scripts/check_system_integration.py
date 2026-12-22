@@ -503,7 +503,7 @@ def main():
             (
                 "oversized_file",
                 "large.jpg",
-                b"x" * (10 * 1024**2 + 1),
+                b"x" * (25 * 1024**2 + 1),
                 413
             ),
         ]

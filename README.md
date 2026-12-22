@@ -54,6 +54,33 @@ Under Development
 - [x] Module 14 - System Integration and Testing
 - [x] Module 15 - Deployment and Final Documentation
 
+## Phase 2 - Model Optimization
+
+- [x] Module 16 - Real-World Diagnostic Evaluation
+- [ ] Module 17 - Feature-Level Investigation
+- [ ] Module 18 - Authentic Dataset Expansion and Augmentation
+- [ ] Module 19 - Feature and Fusion Optimization
+- [ ] Module 20 - Model Retraining and Calibration
+- [ ] Module 21 - Independent Comparative Evaluation
+- [ ] Module 22 - Improved Application Integration and Release
+
+### Real-World Diagnostic Baseline
+
+- Images evaluated: 32
+- Accuracy: 50.00%
+- Balanced accuracy: 57.71%
+- False positive rate: 56.00%
+- AI detection recall: 71.43%
+- ROC-AUC: 55.43%
+
+![Diagnostic Dashboard](results/figures/diagnostic/diagnostic_dashboard.png)
+
+The diagnostic results identify limitations of the existing
+model and establish a baseline for further optimization.
+
+The maximum supported upload size is now 25 MiB.
+
+
 ## Institution
 
 Department of Computer Science and Engineering

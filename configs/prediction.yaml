@@ -1,7 +1,7 @@
 prediction:
   device: "auto"
 
-  max_image_size_mb: 10
+  max_image_size_mb: 25
   max_image_pixels: 40000000
   minimum_dimension: 32
 

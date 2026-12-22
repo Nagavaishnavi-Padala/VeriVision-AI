@@ -2,7 +2,7 @@
 
 const $ = (id) => document.getElementById(id);
 
-const MAX_FILE_SIZE = 10 * 1024 * 1024;
+const MAX_FILE_SIZE = 25 * 1024 * 1024;
 
 const ALLOWED_TYPES = [
     "image/jpeg",
@@ -217,7 +217,7 @@ function selectFile(file) {
 
         showError(
             "Image exceeds the maximum "
-            + "file size of 10 MiB."
+            + "file size of 25 MiB."
         );
 
         return;

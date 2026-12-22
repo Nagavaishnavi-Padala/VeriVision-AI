@@ -25,7 +25,7 @@
             "absolute_difference": 0.0,
             "prediction_label": 0,
             "consistent": true,
-            "response_time_seconds": 0.1066
+            "response_time_seconds": 0.0956
         },
         {
             "image": "000000000776.jpg",
@@ -35,7 +35,7 @@
             "absolute_difference": 0.0,
             "prediction_label": 0,
             "consistent": true,
-            "response_time_seconds": 0.081
+            "response_time_seconds": 0.0695
         },
         {
             "image": "000000001000.jpg",
@@ -45,7 +45,7 @@
             "absolute_difference": 0.0,
             "prediction_label": 0,
             "consistent": true,
-            "response_time_seconds": 0.0767
+            "response_time_seconds": 0.0732
         },
         {
             "image": "000000001425.jpg",
@@ -55,7 +55,7 @@
             "absolute_difference": 0.0,
             "prediction_label": 0,
             "consistent": true,
-            "response_time_seconds": 0.067
+            "response_time_seconds": 0.0666
         },
         {
             "image": "000000001584.jpg",
@@ -65,7 +65,7 @@
             "absolute_difference": 0.0,
             "prediction_label": 0,
             "consistent": true,
-            "response_time_seconds": 0.0703
+            "response_time_seconds": 0.0752
         },
         {
             "image": "r00679daet.png",
@@ -75,7 +75,7 @@
             "absolute_difference": 0.0,
             "prediction_label": 1,
             "consistent": true,
-            "response_time_seconds": 0.1887
+            "response_time_seconds": 0.2117
         },
         {
             "image": "r01170470t.png",
@@ -85,7 +85,7 @@
             "absolute_difference": 0.0,
             "prediction_label": 0,
             "consistent": true,
-            "response_time_seconds": 0.1865
+            "response_time_seconds": 0.1648
         },
         {
             "image": "r01292fd8t.png",
@@ -95,7 +95,7 @@
             "absolute_difference": 0.0,
             "prediction_label": 1,
             "consistent": true,
-            "response_time_seconds": 0.1758
+            "response_time_seconds": 0.1917
         },
         {
             "image": "r0141f0c9t.png",
@@ -105,7 +105,7 @@
             "absolute_difference": 0.0,
             "prediction_label": 0,
             "consistent": true,
-            "response_time_seconds": 0.2356
+            "response_time_seconds": 0.1867
         },
         {
             "image": "r0149a21ct.png",
@@ -115,7 +115,7 @@
             "absolute_difference": 0.0,
             "prediction_label": 0,
             "consistent": true,
-            "response_time_seconds": 0.2116
+            "response_time_seconds": 0.1677
         }
     ],
     "format_tests": [
@@ -123,19 +123,19 @@
             "format": "JPEG",
             "status": "passed",
             "anomaly_score": 0.4260182386323884,
-            "response_time_seconds": 0.1031
+            "response_time_seconds": 0.0897
         },
         {
             "format": "PNG",
             "status": "passed",
             "anomaly_score": 0.4109129697106391,
-            "response_time_seconds": 0.0939
+            "response_time_seconds": 0.0947
         },
         {
             "format": "WEBP",
             "status": "passed",
             "anomaly_score": 0.4236198647851632,
-            "response_time_seconds": 0.1105
+            "response_time_seconds": 0.0994
         }
     ],
     "error_tests": [
@@ -171,19 +171,19 @@
         }
     ],
     "performance": {
-        "model_loading_seconds": 2.3175,
-        "explanation_seconds": 4.9856,
+        "model_loading_seconds": 13.1681,
+        "explanation_seconds": 5.3689,
         "sample_count": 10,
-        "mean_prediction_seconds": 0.14,
-        "median_prediction_seconds": 0.1412,
-        "minimum_prediction_seconds": 0.067,
-        "maximum_prediction_seconds": 0.2356
+        "mean_prediction_seconds": 0.1303,
+        "median_prediction_seconds": 0.1302,
+        "minimum_prediction_seconds": 0.0666,
+        "maximum_prediction_seconds": 0.2117
     },
     "resources": {
         "before_loading": {
-            "process_ram_mb": 711.07,
-            "system_ram_percent": 90.2,
-            "system_cpu_percent": 9.3,
+            "process_ram_mb": 710.21,
+            "system_ram_percent": 83.4,
+            "system_cpu_percent": 8.0,
             "cuda_available": true,
             "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
             "gpu_allocated_mb": 0.0,
@@ -191,9 +191,9 @@
             "gpu_peak_allocated_mb": 0.0
         },
         "after_loading": {
-            "process_ram_mb": 890.87,
-            "system_ram_percent": 91.8,
-            "system_cpu_percent": 30.0,
+            "process_ram_mb": 891.65,
+            "system_ram_percent": 85.1,
+            "system_cpu_percent": 4.5,
             "cuda_available": true,
             "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
             "gpu_allocated_mb": 84.14,
@@ -201,9 +201,9 @@
             "gpu_peak_allocated_mb": 84.14
         },
         "after_inference": {
-            "process_ram_mb": 1165.39,
-            "system_ram_percent": 92.9,
-            "system_cpu_percent": 32.3,
+            "process_ram_mb": 1195.41,
+            "system_ram_percent": 84.2,
+            "system_cpu_percent": 42.9,
             "cuda_available": true,
             "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
             "gpu_allocated_mb": 102.39,

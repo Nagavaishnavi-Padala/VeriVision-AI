@@ -57,7 +57,7 @@ http://127.0.0.1:8000/api/health
 
 Use JPEG, PNG or WebP images.
 
-Ensure the file does not exceed 10 MiB
+Ensure the file does not exceed 25 MiB
 and is not corrupted.
 
 ## Explanation Generation Is Slow

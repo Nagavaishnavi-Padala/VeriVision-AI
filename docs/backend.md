@@ -30,7 +30,7 @@ The backend supports JPEG, PNG and WebP images.
 
 Input restrictions:
 
-- Maximum file size: 10 MiB
+- Maximum file size: 25 MiB
 - Minimum image dimension: 32 pixels
 - Maximum image resolution: 40 million pixels
 - Animated images are not supported
