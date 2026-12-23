@@ -59,7 +59,7 @@ Under Development
 - [x] Module 16 - Real-World Diagnostic Evaluation
 - [x] Module 17 - Feature-Level Investigation
 - [ ] Module 18 - Authentic Dataset Expansion and Augmentation
-- [ ] Module 19 - Feature and Fusion Optimization
+- [x] Module 19 - Optimized Feature Extraction and Stability Analysis
 - [ ] Module 20 - Model Retraining and Calibration
 - [ ] Module 21 - Independent Comparative Evaluation
 - [ ] Module 22 - Improved Application Integration and Release
@@ -521,3 +521,19 @@ remain in the same dataset split.
 ![Dataset Expansion Dashboard](results/figures/dataset_expansion/dataset_expansion_dashboard.png)
 
 See [Dataset Expansion Documentation](docs/dataset_expansion.md).
+
+## Optimized Feature Extraction
+
+The expanded authentic-source dataset contains 14,430
+images represented by 384-dimensional semantic features
+and 72-dimensional forensic features.
+
+Transformation stability experiments indicate that
+semantic features are more stable than forensic
+features under compression, resizing, blur, noise
+and simulated social media processing.
+
+![Feature Stability](results/figures/optimized_features/transformation_stability.png)
+
+For additional details, refer to
+[Optimized Feature Documentation](docs/optimized_features.md).
