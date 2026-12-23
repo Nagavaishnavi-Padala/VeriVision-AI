@@ -1,0 +1,20 @@
+{
+    "module": "18 Part 2",
+    "part1_images": 11539,
+    "part1_images_retained": 11539,
+    "excluded_existing_parents": 0,
+    "new_originals": 1000,
+    "new_training_originals": 800,
+    "new_validation_originals": 200,
+    "new_augmentations": 1891,
+    "rejected_candidates": 0,
+    "duplicate_augmentations": 109,
+    "total_images": 14430,
+    "training_images": 12400,
+    "validation_images": 2030,
+    "protected_images_checked": 2732,
+    "phash_threshold": 4,
+    "model_artifacts_unchanged": true,
+    "parent_split_leakage": false,
+    "model_retrained": false
+}

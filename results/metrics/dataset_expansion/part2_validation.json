@@ -1,0 +1,13 @@
+{
+    "total_images": 14430,
+    "original_images": 5000,
+    "augmented_images": 9430,
+    "protected_images_checked": 2732,
+    "authentic_only": true,
+    "unique_file_hashes": true,
+    "unique_pixel_hashes": true,
+    "canonical_pixel_hashes": true,
+    "protected_exact_overlap": false,
+    "parent_split_leakage": false,
+    "model_artifacts_unchanged": true
+}
