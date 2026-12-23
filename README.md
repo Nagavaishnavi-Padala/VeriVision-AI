@@ -506,3 +506,18 @@ photographs.
 
 Detailed results are available in
 [Module 17 Documentation](docs/feature_analysis.md).
+
+### Authentic Dataset Expansion
+
+The authentic training and validation datasets are
+expanded using controlled image transformations.
+
+The augmentation pipeline prioritizes compression,
+resizing, blur and noise based on Module 17 findings.
+
+Original photographs and their transformed versions
+remain in the same dataset split.
+
+![Dataset Expansion Dashboard](results/figures/dataset_expansion/dataset_expansion_dashboard.png)
+
+See [Dataset Expansion Documentation](docs/dataset_expansion.md).

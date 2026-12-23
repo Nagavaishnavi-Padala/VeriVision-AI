@@ -1,0 +1,19 @@
+{
+    "module": 18,
+    "existing_originals": 4000,
+    "additional_originals": 0,
+    "total_originals": 4000,
+    "attempted_augmentations": 8000,
+    "generated_augmentations": 7539,
+    "total_images": 11539,
+    "training_images": 10091,
+    "validation_images": 1448,
+    "rejected_images": 461,
+    "failed_operations": 0,
+    "authentic_only": true,
+    "parent_split_leakage": false,
+    "exact_duplicate_leakage": false,
+    "original_images_unchanged": true,
+    "model_retrained": false,
+    "threshold_modified": false
+}

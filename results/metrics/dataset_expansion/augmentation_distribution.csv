@@ -1,0 +1,15 @@
+split,augmentation,images
+train,brightness,366
+train,gaussian_blur,1073
+train,gaussian_noise,1104
+train,jpeg_compression,1671
+train,original,3500
+train,resize,736
+train,social_media_simulation,1641
+validation,brightness,42
+validation,gaussian_blur,157
+validation,gaussian_noise,160
+validation,jpeg_compression,246
+validation,original,500
+validation,resize,104
+validation,social_media_simulation,239
