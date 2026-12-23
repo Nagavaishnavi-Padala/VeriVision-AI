@@ -1,0 +1,46 @@
+model,grouping,category,images,image_policy_fpr,parent_policy_fpr
+semantic_only,source,MS COCO 2017,436,0.016055045871559634,0.009174311926605505
+semantic_only,source,Open Images,176,0.1534090909090909,0.11931818181818182
+semantic_only,augmentation,brightness,16,0.0,0.0
+semantic_only,augmentation,gaussian_blur,74,0.08108108108108109,0.04054054054054054
+semantic_only,augmentation,gaussian_noise,65,0.046153846153846156,0.046153846153846156
+semantic_only,augmentation,jpeg_compression,104,0.038461538461538464,0.028846153846153848
+semantic_only,augmentation,original,210,0.06190476190476191,0.0380952380952381
+semantic_only,augmentation,resize,38,0.0,0.0
+semantic_only,augmentation,social_media_simulation,105,0.0761904761904762,0.0761904761904762
+forensic_only,source,MS COCO 2017,436,0.020642201834862386,0.009174311926605505
+forensic_only,source,Open Images,176,0.056818181818181816,0.028409090909090908
+forensic_only,augmentation,brightness,16,0.0,0.0
+forensic_only,augmentation,gaussian_blur,74,0.0,0.0
+forensic_only,augmentation,gaussian_noise,65,0.07692307692307693,0.06153846153846154
+forensic_only,augmentation,jpeg_compression,104,0.028846153846153848,0.0
+forensic_only,augmentation,original,210,0.023809523809523808,0.014285714285714285
+forensic_only,augmentation,resize,38,0.02631578947368421,0.0
+forensic_only,augmentation,social_media_simulation,105,0.047619047619047616,0.01904761904761905
+equal_fusion,source,MS COCO 2017,436,0.020642201834862386,0.006880733944954129
+equal_fusion,source,Open Images,176,0.1534090909090909,0.056818181818181816
+equal_fusion,augmentation,brightness,16,0.0625,0.0
+equal_fusion,augmentation,gaussian_blur,74,0.013513513513513514,0.0
+equal_fusion,augmentation,gaussian_noise,65,0.07692307692307693,0.03076923076923077
+equal_fusion,augmentation,jpeg_compression,104,0.057692307692307696,0.028846153846153848
+equal_fusion,augmentation,original,210,0.06190476190476191,0.023809523809523808
+equal_fusion,augmentation,resize,38,0.05263157894736842,0.0
+equal_fusion,augmentation,social_media_simulation,105,0.0761904761904762,0.02857142857142857
+semantic_dominant,source,MS COCO 2017,436,0.011467889908256881,0.0045871559633027525
+semantic_dominant,source,Open Images,176,0.14772727272727273,0.10795454545454546
+semantic_dominant,augmentation,brightness,16,0.0,0.0
+semantic_dominant,augmentation,gaussian_blur,74,0.04054054054054054,0.02702702702702703
+semantic_dominant,augmentation,gaussian_noise,65,0.046153846153846156,0.03076923076923077
+semantic_dominant,augmentation,jpeg_compression,104,0.057692307692307696,0.028846153846153848
+semantic_dominant,augmentation,original,210,0.04285714285714286,0.0380952380952381
+semantic_dominant,augmentation,resize,38,0.05263157894736842,0.02631578947368421
+semantic_dominant,augmentation,social_media_simulation,105,0.0761904761904762,0.047619047619047616
+stability_aware,source,MS COCO 2017,436,0.0045871559633027525,0.0045871559633027525
+stability_aware,source,Open Images,176,0.0625,0.05113636363636364
+stability_aware,augmentation,brightness,16,0.0,0.0
+stability_aware,augmentation,gaussian_blur,74,0.0,0.0
+stability_aware,augmentation,gaussian_noise,65,0.03076923076923077,0.03076923076923077
+stability_aware,augmentation,jpeg_compression,104,0.028846153846153848,0.028846153846153848
+stability_aware,augmentation,original,210,0.023809523809523808,0.023809523809523808
+stability_aware,augmentation,resize,38,0.0,0.0
+stability_aware,augmentation,social_media_simulation,105,0.02857142857142857,0.009523809523809525

@@ -1,0 +1,25 @@
+optimization:
+  random_seed: 42
+
+  semantic_dimensions: 384
+  forensic_dimensions: 72
+
+  pca_variance: 0.95
+
+  n_estimators: 200
+  max_samples: 256
+  n_jobs: -1
+
+  target_false_positive_rate: 0.05
+  calibration_parent_fraction: 0.70
+
+  stability_floor: 0.05
+
+  primary_candidate: stability_aware
+
+  candidates:
+    semantic_only: [1.0, 0.0]
+    forensic_only: [0.0, 1.0]
+    equal_fusion: [0.5, 0.5]
+    semantic_dominant: [0.8, 0.2]
+    stability_aware: adaptive
