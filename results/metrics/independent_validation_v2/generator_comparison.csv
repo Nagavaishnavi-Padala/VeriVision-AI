@@ -1,0 +1,13 @@
+model,condition,generator,images,correct_predictions,accuracy
+original_fusion,original,camera,10,6,0.6
+original_fusion,original,chatgpt,4,0,0.0
+original_fusion,whatsapp,camera,10,3,0.3
+original_fusion,whatsapp,chatgpt,4,0,0.0
+expanded_original__late_fusion,original,camera,10,7,0.7
+expanded_original__late_fusion,original,chatgpt,4,0,0.0
+expanded_original__late_fusion,whatsapp,camera,10,8,0.8
+expanded_original__late_fusion,whatsapp,chatgpt,4,0,0.0
+expanded_original__semantic_only,original,camera,10,8,0.8
+expanded_original__semantic_only,original,chatgpt,4,0,0.0
+expanded_original__semantic_only,whatsapp,camera,10,9,0.9
+expanded_original__semantic_only,whatsapp,chatgpt,4,0,0.0
