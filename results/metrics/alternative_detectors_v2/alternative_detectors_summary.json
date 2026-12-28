@@ -1,0 +1,18 @@
+{
+    "module": "21 Part 4",
+    "training_images": 4300,
+    "calibration_images": 700,
+    "benchmark_images": 2000,
+    "models_evaluated": 12,
+    "authentic_only_training": true,
+    "authentic_only_calibration": true,
+    "synthetic_training_images": 0,
+    "evaluation_type": "development_comparison",
+    "independent_pilot_used": false,
+    "fresh_independent_validation": false,
+    "best_development_model": "knn__semantic",
+    "models_meeting_targets": [],
+    "protected_artifacts_unchanged": true,
+    "approved_for_deployment": false,
+    "elapsed_seconds": 14.26
+}

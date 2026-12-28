@@ -1,0 +1,18 @@
+{
+    "module": "21 Part 4",
+    "alternative_models": 12,
+    "total_models_compared": 15,
+    "pilot_images": 28,
+    "independent_source_images": 14,
+    "authentic_pairs": 10,
+    "synthetic_pairs": 4,
+    "evaluation_type": "development_comparison",
+    "pilot_reused": true,
+    "model_retrained": false,
+    "threshold_retuned": false,
+    "best_pilot_model": "mahalanobis__semantic",
+    "models_meeting_targets": [],
+    "protected_artifacts_unchanged": true,
+    "fresh_independent_validation": false,
+    "approved_for_deployment": false
+}
