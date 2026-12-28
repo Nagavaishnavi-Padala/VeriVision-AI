@@ -1,0 +1,7 @@
+model,category,pairs,both_correct,both_incorrect,correct_to_incorrect,incorrect_to_correct,prediction_flip_rate,mean_score_change
+expanded_original__late_fusion,authentic,10,7,2,0,1,0.1,0.05726865676327939
+expanded_original__late_fusion,synthetic,4,0,4,0,0,0.0,0.01370922265249881
+expanded_original__semantic_only,authentic,10,8,1,0,1,0.1,-0.0002749472639034578
+expanded_original__semantic_only,synthetic,4,0,4,0,0,0.0,0.00011882740310677209
+original_fusion,authentic,10,2,3,4,1,0.5,0.013580885370897
+original_fusion,synthetic,4,0,4,0,0,0.0,0.004044975331462336

@@ -1,0 +1,29 @@
+split,source,augmentation,images
+train,MS COCO 2017,brightness,366
+train,MS COCO 2017,gaussian_blur,1073
+train,MS COCO 2017,gaussian_noise,1104
+train,MS COCO 2017,jpeg_compression,1671
+train,MS COCO 2017,original,3500
+train,MS COCO 2017,resize,736
+train,MS COCO 2017,social_media_simulation,1641
+train,Open Images,brightness,80
+train,Open Images,gaussian_blur,244
+train,Open Images,gaussian_noise,243
+train,Open Images,jpeg_compression,381
+train,Open Images,original,800
+train,Open Images,resize,131
+train,Open Images,social_media_simulation,430
+validation,MS COCO 2017,brightness,42
+validation,MS COCO 2017,gaussian_blur,157
+validation,MS COCO 2017,gaussian_noise,160
+validation,MS COCO 2017,jpeg_compression,246
+validation,MS COCO 2017,original,500
+validation,MS COCO 2017,resize,104
+validation,MS COCO 2017,social_media_simulation,239
+validation,Open Images,brightness,17
+validation,Open Images,gaussian_blur,62
+validation,Open Images,gaussian_noise,66
+validation,Open Images,jpeg_compression,102
+validation,Open Images,original,200
+validation,Open Images,resize,41
+validation,Open Images,social_media_simulation,94

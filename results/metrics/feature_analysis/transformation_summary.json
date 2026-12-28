@@ -1,0 +1,98 @@
+{
+    "original_images": 8,
+    "conditions": [
+        "original",
+        "png_reference",
+        "jpeg_95",
+        "jpeg_50",
+        "resize_50",
+        "gaussian_blur",
+        "gaussian_noise"
+    ],
+    "expected_evaluations": 56,
+    "successful_evaluations": 56,
+    "failed_evaluations": 0,
+    "complete_paired_images": 8,
+    "original_images_unchanged": true,
+    "model_retrained": false,
+    "threshold_modified": false,
+    "results": [
+        {
+            "condition": "original",
+            "images": 8,
+            "authentic_accuracy": 0.5,
+            "false_positive_rate": 0.5,
+            "mean_anomaly_score": 0.4704239519438754,
+            "mean_score_change": 0.0,
+            "authentic_to_ai_flips": 0,
+            "mean_semantic_similarity": 0.9999999776482582,
+            "mean_forensic_raw_l2_distance": 0.0
+        },
+        {
+            "condition": "png_reference",
+            "images": 8,
+            "authentic_accuracy": 0.5,
+            "false_positive_rate": 0.5,
+            "mean_anomaly_score": 0.4704239519438754,
+            "mean_score_change": 0.0,
+            "authentic_to_ai_flips": 0,
+            "mean_semantic_similarity": 0.9999999776482582,
+            "mean_forensic_raw_l2_distance": 0.0
+        },
+        {
+            "condition": "jpeg_95",
+            "images": 8,
+            "authentic_accuracy": 0.75,
+            "false_positive_rate": 0.25,
+            "mean_anomaly_score": 0.4574894145143489,
+            "mean_score_change": -0.012934537429526535,
+            "authentic_to_ai_flips": 0,
+            "mean_semantic_similarity": 0.9999571740627289,
+            "mean_forensic_raw_l2_distance": 0.20514633040875196
+        },
+        {
+            "condition": "jpeg_50",
+            "images": 8,
+            "authentic_accuracy": 0.25,
+            "false_positive_rate": 0.75,
+            "mean_anomaly_score": 0.49373160880614814,
+            "mean_score_change": 0.023307656862272735,
+            "authentic_to_ai_flips": 2,
+            "mean_semantic_similarity": 0.9990107044577599,
+            "mean_forensic_raw_l2_distance": 0.9751562811434269
+        },
+        {
+            "condition": "resize_50",
+            "images": 8,
+            "authentic_accuracy": 0.375,
+            "false_positive_rate": 0.625,
+            "mean_anomaly_score": 0.4714235245550458,
+            "mean_score_change": 0.0009995726111704448,
+            "authentic_to_ai_flips": 1,
+            "mean_semantic_similarity": 0.9999470859766006,
+            "mean_forensic_raw_l2_distance": 0.4783610329031944
+        },
+        {
+            "condition": "gaussian_blur",
+            "images": 8,
+            "authentic_accuracy": 0.0,
+            "false_positive_rate": 1.0,
+            "mean_anomaly_score": 0.489050541932559,
+            "mean_score_change": 0.018626589988683592,
+            "authentic_to_ai_flips": 4,
+            "mean_semantic_similarity": 0.9998025298118591,
+            "mean_forensic_raw_l2_distance": 0.6488520987331867
+        },
+        {
+            "condition": "gaussian_noise",
+            "images": 8,
+            "authentic_accuracy": 0.25,
+            "false_positive_rate": 0.75,
+            "mean_anomaly_score": 0.4777521551466893,
+            "mean_score_change": 0.007328203202813875,
+            "authentic_to_ai_flips": 2,
+            "mean_semantic_similarity": 0.9998472332954407,
+            "mean_forensic_raw_l2_distance": 0.45681229047477245
+        }
+    ]
+}

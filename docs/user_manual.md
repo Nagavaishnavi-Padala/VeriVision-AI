@@ -26,7 +26,7 @@ Supported formats:
 - PNG
 - WebP
 
-Maximum upload size: 10 MiB.
+Maximum upload size: 25 MiB.
 
 ## Image Analysis
 

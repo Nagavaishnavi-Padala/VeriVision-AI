@@ -844,3 +844,37 @@ th {
     }
 
 }
+
+/* Module 22 model selection */
+
+.model-selection {
+    margin: 20px 0;
+}
+
+.model-selection label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.model-selection select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    background: #142238;
+    color: #f1f5f9;
+    border: 1px solid #475569;
+    font-size: 14px;
+}
+
+.model-selection select:disabled {
+    opacity: 0.6;
+}
+
+.model-selection .note {
+    margin-top: 8px;
+}
+
+#active-model {
+    margin: 12px 0;
+}

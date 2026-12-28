@@ -1,0 +1,92 @@
+{
+    "experiment": "Real-world diagnostic evaluation",
+    "model_version": "v1.0.0",
+    "threshold": 0.4619608552243838,
+    "images_discovered": 32,
+    "images_evaluated": 32,
+    "failed_images": 0,
+    "metrics": {
+        "total_images": 32,
+        "authentic_images": 25,
+        "synthetic_images": 7,
+        "accuracy": 0.5,
+        "balanced_accuracy": 0.5771428571428572,
+        "precision": 0.2631578947368421,
+        "recall": 0.7142857142857143,
+        "f1_score": 0.38461538461538464,
+        "roc_auc": 0.5542857142857143,
+        "false_positive_rate": 0.56,
+        "false_negative_rate": 0.2857142857142857,
+        "true_negatives": 11,
+        "false_positives": 14,
+        "false_negatives": 2,
+        "true_positives": 5
+    },
+    "category_performance": [
+        {
+            "category": "authentic/general",
+            "total_images": 8,
+            "correct_predictions": 5,
+            "incorrect_predictions": 3,
+            "accuracy": 0.625,
+            "mean_anomaly_score": 0.4609030832300221,
+            "minimum_anomaly_score": 0.44424786831411295,
+            "maximum_anomaly_score": 0.49487183803167745,
+            "standard_deviation": 0.018789488300479603
+        },
+        {
+            "category": "authentic/original",
+            "total_images": 8,
+            "correct_predictions": 4,
+            "incorrect_predictions": 4,
+            "accuracy": 0.5,
+            "mean_anomaly_score": 0.4704239519438754,
+            "minimum_anomaly_score": 0.4438840534119952,
+            "maximum_anomaly_score": 0.5237046211895691,
+            "standard_deviation": 0.026138350153946728
+        },
+        {
+            "category": "authentic/whatsapp",
+            "total_images": 9,
+            "correct_predictions": 2,
+            "incorrect_predictions": 7,
+            "accuracy": 0.2222222222222222,
+            "mean_anomaly_score": 0.47925254387148464,
+            "minimum_anomaly_score": 0.44870418899289194,
+            "maximum_anomaly_score": 0.5159384728849288,
+            "standard_deviation": 0.018568525591048306
+        },
+        {
+            "category": "synthetic/chatgpt",
+            "total_images": 7,
+            "correct_predictions": 5,
+            "incorrect_predictions": 2,
+            "accuracy": 0.7142857142857143,
+            "mean_anomaly_score": 0.4718400235900368,
+            "minimum_anomaly_score": 0.4538817597939456,
+            "maximum_anomaly_score": 0.4885183389960538,
+            "standard_deviation": 0.011329655300330373
+        }
+    ],
+    "mean_processing_time_seconds": 0.31095625,
+    "artifact_integrity": {
+        "before": {
+            "artifacts/anomaly/isolation_forest.joblib": "dabd0782a0da5f10d1c95a725ba5e10300cfb061ef7148a79e7961290637ff6e",
+            "artifacts/fusion/fusion_pipeline.joblib": "485df83b5c3995e2acb67fb70a5bca250ae5082ee452434ce2412f2ba2acd54e"
+        },
+        "after": {
+            "artifacts/anomaly/isolation_forest.joblib": "dabd0782a0da5f10d1c95a725ba5e10300cfb061ef7148a79e7961290637ff6e",
+            "artifacts/fusion/fusion_pipeline.joblib": "485df83b5c3995e2acb67fb70a5bca250ae5082ee452434ce2412f2ba2acd54e"
+        },
+        "unchanged": true
+    },
+    "model_retrained": false,
+    "threshold_modified": false,
+    "limitations": [
+        "Small diagnostic dataset",
+        "Imbalanced class distribution",
+        "Only available generator groups evaluated",
+        "Not an independent generalization benchmark",
+        "Compression causality requires matched image pairs"
+    ]
+}

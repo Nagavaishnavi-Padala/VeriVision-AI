@@ -1,0 +1,21 @@
+{
+    "project": "VeriVision AI",
+    "version": "2.0.0",
+    "release_type": "academic_research_prototype",
+    "website_models": 13,
+    "alternative_models": 12,
+    "pilot_models_compared": 15,
+    "functional_prediction_requests": 26,
+    "successful_prediction_requests": 26,
+    "baseline_explanation_verified": true,
+    "backup_files": 297,
+    "backup_size_mib": 80.8,
+    "backup_checksum_verification": true,
+    "full_restore_test_performed": false,
+    "datasets_included": false,
+    "feature_caches_included": false,
+    "virtual_environment_included": false,
+    "pretrained_dinov2_weights_included": false,
+    "approved_for_deployment": false,
+    "manual_verification_required": true
+}

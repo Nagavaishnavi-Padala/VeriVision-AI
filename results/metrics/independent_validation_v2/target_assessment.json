@@ -1,0 +1,24 @@
+{
+    "primary_candidate": "expanded_original__late_fusion",
+    "conditions": {
+        "original": {
+            "authentic_accuracy": 0.7,
+            "ai_detection_recall": 0.0,
+            "false_positive_rate": 0.3,
+            "authentic_target_met": false,
+            "recall_target_met": false,
+            "fpr_target_met": false
+        },
+        "whatsapp": {
+            "authentic_accuracy": 0.8,
+            "ai_detection_recall": 0.0,
+            "false_positive_rate": 0.2,
+            "authentic_target_met": false,
+            "recall_target_met": false,
+            "fpr_target_met": false
+        }
+    },
+    "all_proposed_targets_met": false,
+    "approved_for_deployment": false,
+    "manual_review_required": true
+}

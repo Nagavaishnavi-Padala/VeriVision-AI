@@ -25,7 +25,7 @@ application:
   frontend: HTML CSS JavaScript
   backend: FastAPI
   server: Uvicorn
-  maximum_upload_mb: 10
+  maximum_upload_mb: 25
 
 routes:
   website: /app/

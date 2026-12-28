@@ -1,0 +1,84 @@
+{
+    "module": 17,
+    "images": 32,
+    "authentic_images": 25,
+    "synthetic_images": 7,
+    "semantic_dimensions": 384,
+    "forensic_dimensions": 72,
+    "models": [
+        {
+            "model": "Semantic-only",
+            "images": 32,
+            "feature_dimensions": 290,
+            "threshold": 0.46062639375393594,
+            "accuracy": 0.84375,
+            "balanced_accuracy": 0.7971428571428572,
+            "precision": 0.625,
+            "recall": 0.7142857142857143,
+            "f1_score": 0.6666666666666666,
+            "roc_auc": 0.8971428571428571,
+            "false_positive_rate": 0.12,
+            "true_negatives": 22,
+            "false_positives": 3,
+            "false_negatives": 2,
+            "true_positives": 5
+        },
+        {
+            "model": "Forensic-only",
+            "images": 32,
+            "feature_dimensions": 25,
+            "threshold": 0.49943044614317283,
+            "accuracy": 0.34375,
+            "balanced_accuracy": 0.22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0,
+            "roc_auc": 0.2057142857142857,
+            "false_positive_rate": 0.56,
+            "true_negatives": 11,
+            "false_positives": 14,
+            "false_negatives": 7,
+            "true_positives": 0
+        },
+        {
+            "model": "Existing fusion",
+            "images": 32,
+            "feature_dimensions": 284,
+            "threshold": 0.4619608552243838,
+            "accuracy": 0.5,
+            "balanced_accuracy": 0.5771428571428572,
+            "precision": 0.2631578947368421,
+            "recall": 0.7142857142857143,
+            "f1_score": 0.38461538461538464,
+            "roc_auc": 0.5542857142857143,
+            "false_positive_rate": 0.56,
+            "true_negatives": 11,
+            "false_positives": 14,
+            "false_negatives": 2,
+            "true_positives": 5
+        }
+    ],
+    "experimental_training": "authentic_only",
+    "diagnostic_threshold_tuning": false,
+    "deployed_model_retrained": false,
+    "experimental_detectors_fitted": true,
+    "artifact_integrity": {
+        "before": {
+            "isolation_forest.joblib": "dabd0782a0da5f10d1c95a725ba5e10300cfb061ef7148a79e7961290637ff6e",
+            "threshold.json": "2236e07df7d47d64bd077e4dca014da88e900c7a6a19e0608c24cf3d066fa557",
+            "fusion_pipeline.joblib": "485df83b5c3995e2acb67fb70a5bca250ae5082ee452434ce2412f2ba2acd54e"
+        },
+        "after": {
+            "isolation_forest.joblib": "dabd0782a0da5f10d1c95a725ba5e10300cfb061ef7148a79e7961290637ff6e",
+            "threshold.json": "2236e07df7d47d64bd077e4dca014da88e900c7a6a19e0608c24cf3d066fa557",
+            "fusion_pipeline.joblib": "485df83b5c3995e2acb67fb70a5bca250ae5082ee452434ce2412f2ba2acd54e"
+        },
+        "unchanged": true
+    },
+    "limitations": [
+        "Small diagnostic dataset",
+        "Experimental detectors reconstructed",
+        "Mean replacement is not causal attribution",
+        "Diagnostic results are not independent final evaluation"
+    ]
+}

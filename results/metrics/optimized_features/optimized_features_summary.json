@@ -1,0 +1,49 @@
+{
+    "total_images": 14430,
+    "reused_features": 4000,
+    "new_features": 10430,
+    "semantic_shape": [
+        14430,
+        384
+    ],
+    "forensic_shape": [
+        14430,
+        72
+    ],
+    "dtype": "float32",
+    "all_finite": true,
+    "authentic_only": true,
+    "test_data_used": false,
+    "model_artifacts_unchanged": true,
+    "model_checksums": {
+        "isolation_forest.joblib": "dabd0782a0da5f10d1c95a725ba5e10300cfb061ef7148a79e7961290637ff6e",
+        "threshold.json": "2236e07df7d47d64bd077e4dca014da88e900c7a6a19e0608c24cf3d066fa557",
+        "fusion_pipeline.joblib": "485df83b5c3995e2acb67fb70a5bca250ae5082ee452434ce2412f2ba2acd54e"
+    },
+    "manifest_sha256": "409310ca4005050fd588fcdac323d8a6cc029b7bb78a2c7a133c3ed5f41bc342",
+    "splits": {
+        "train": {
+            "images": 12400,
+            "semantic_shape": [
+                12400,
+                384
+            ],
+            "forensic_shape": [
+                12400,
+                72
+            ]
+        },
+        "validation": {
+            "images": 2030,
+            "semantic_shape": [
+                2030,
+                384
+            ],
+            "forensic_shape": [
+                2030,
+                72
+            ]
+        }
+    },
+    "current_run_seconds": 615.86
+}

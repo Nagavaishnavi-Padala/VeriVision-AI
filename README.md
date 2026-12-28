@@ -54,6 +54,33 @@ Under Development
 - [x] Module 14 - System Integration and Testing
 - [x] Module 15 - Deployment and Final Documentation
 
+## Phase 2 - Model Optimization
+
+- [x] Module 16 - Real-World Diagnostic Evaluation
+- [x] Module 17 - Feature-Level Investigation
+- [x] Module 18 - Authentic Dataset Expansion and Augmentation
+- [x] Module 19 - Optimized Feature Extraction and Stability Analysis
+- [x] Module 20 - Model Retraining and Stability-Aware Feature Fusion
+- [ ] Module 21 - Independent Comparative Evaluation
+- [ ] Module 22 - Improved Application Integration and Release
+
+### Real-World Diagnostic Baseline
+
+- Images evaluated: 32
+- Accuracy: 50.00%
+- Balanced accuracy: 57.71%
+- False positive rate: 56.00%
+- AI detection recall: 71.43%
+- ROC-AUC: 55.43%
+
+![Diagnostic Dashboard](results/figures/diagnostic/diagnostic_dashboard.png)
+
+The diagnostic results identify limitations of the existing
+model and establish a baseline for further optimization.
+
+The maximum supported upload size is now 25 MiB.
+
+
 ## Institution
 
 Department of Computer Science and Engineering
@@ -465,3 +492,239 @@ evidence of image authenticity.
 All 16 development modules implemented.
 
 Version: 1.0.0
+
+### Feature-Level Investigation
+
+The existing detector is investigated using semantic-only,
+forensic-only and fused feature configurations.
+
+Controlled transformations measure the effects of
+compression, resizing, blur and noise on authentic
+photographs.
+
+![Feature Analysis Dashboard](results/figures/feature_analysis/feature_analysis_dashboard.png)
+
+Detailed results are available in
+[Module 17 Documentation](docs/feature_analysis.md).
+
+### Authentic Dataset Expansion
+
+The authentic training and validation datasets are
+expanded using controlled image transformations.
+
+The augmentation pipeline prioritizes compression,
+resizing, blur and noise based on Module 17 findings.
+
+Original photographs and their transformed versions
+remain in the same dataset split.
+
+![Dataset Expansion Dashboard](results/figures/dataset_expansion/dataset_expansion_dashboard.png)
+
+See [Dataset Expansion Documentation](docs/dataset_expansion.md).
+
+## Optimized Feature Extraction
+
+The expanded authentic-source dataset contains 14,430
+images represented by 384-dimensional semantic features
+and 72-dimensional forensic features.
+
+Transformation stability experiments indicate that
+semantic features are more stable than forensic
+features under compression, resizing, blur, noise
+and simulated social media processing.
+
+![Feature Stability](results/figures/optimized_features/transformation_stability.png)
+
+For additional details, refer to
+[Optimized Feature Documentation](docs/optimized_features.md).
+
+## Stability-Aware Model Optimization
+
+VeriVision AI incorporates stability-aware feature
+weighting to reduce sensitivity to ordinary image
+transformations.
+
+The primary optimized candidate uses training-derived
+semantic and forensic group weights of approximately
+80.28% and 19.72%, respectively.
+
+The model achieved a 2.12% false-positive rate on a
+separate authentic validation audit containing
+612 images.
+
+These preliminary results require independent
+evaluation on both authentic and synthetic images.
+
+![Optimized Model Comparison](results/figures/optimized_models/candidate_comparison.png)
+
+For further details, refer to
+[Optimized Model Documentation](docs/optimized_models.md).
+
+
+# VeriVision AI
+
+### Beyond the Visible: Intelligent Image Authentication
+
+Zero-Shot Detection of AI-Generated Images from Unknown
+Generative Models Using Semantic and Forensic Feature Fusion.
+
+## Project Overview
+
+VeriVision AI is an experimental image authentication
+system that investigates authentic-only anomaly detection
+for identifying potentially AI-generated images.
+
+The project combines semantic intelligence and digital
+image forensics without using synthetic images to train
+the anomaly detectors.
+
+## System Architecture
+
+Image Upload
+    -> Image Validation
+    -> Semantic and Forensic Feature Extraction
+    -> Feature Normalization and Fusion
+    -> PCA Dimensionality Reduction
+    -> Anomaly Detection
+    -> Assessment and Forensic Explanation
+
+## Technologies
+
+- Python 3.11
+- PyTorch
+- DINOv2 Vision Transformer
+- OpenCV
+- NumPy and Pandas
+- Scikit-learn
+- FastAPI
+- HTML, CSS and JavaScript
+
+## Features
+
+- Image upload and preview
+- JPEG, PNG and WebP support
+- 25 MiB maximum upload size
+- 13 selectable detection models
+- Authentic-only anomaly detector training
+- Dynamic anomaly score visualization
+- Forensic explanation for the original fusion detector
+- Downloadable analysis reports
+- Downloadable forensic dashboards
+
+## Detection Algorithms
+
+- Isolation Forest
+- One-Class SVM
+- K-Nearest Neighbors
+- Regularized Mahalanobis Distance
+
+Alternative detectors use semantic-only, forensic-only
+or fused feature representations.
+
+## Datasets
+
+- MS COCO
+- Open Images
+- Synthbuster
+- Tiny-GenImage
+- Small manually collected pilot dataset
+
+The expanded authentic dataset contains 5000 original
+images and 9430 augmented images.
+
+## Initial Benchmark Results
+
+| Model | Accuracy | AI Recall | ROC-AUC |
+|---|---:|---:|---:|
+| Semantic only | 67.60% | 40.90% | 87.50% |
+| Forensic only | 52.60% | 10.30% | 60.87% |
+| Proposed fusion | 59.25% | 24.20% | 80.46% |
+
+The original fusion model achieved 57.14% accuracy
+and 58.61% ROC-AUC on the external Tiny-GenImage subset.
+
+## Extended Investigation
+
+The project evaluated alternative feature representations,
+dataset expansion, image augmentation, stability-aware
+fusion and alternative anomaly detection algorithms.
+
+KNN semantic achieved 90.47% ROC-AUC on the reused
+COCO/Synthbuster development benchmark.
+
+However, none of the 15 compared models detected the
+AI-generated images in the final small pilot dataset.
+
+These findings demonstrate limitations in sensitivity
+and cross-dataset generalization.
+
+## Explainability
+
+The original fusion detector supports:
+
+- Noise residual visualization
+- Frequency spectrum analysis
+- Local residual energy visualization
+- Occlusion-based model sensitivity
+
+These visualizations do not establish the location
+of AI-generated or manipulated regions.
+
+## Running the Application
+
+For the configured local Windows environment, run:
+
+    start_verivision_v2.bat
+
+Open:
+
+    http://127.0.0.1:8001/app/
+
+API documentation:
+
+    http://127.0.0.1:8001/docs
+
+The trained model artifacts, Python environment and
+required DINOv2 weights must be available locally.
+
+Large datasets, feature caches and trained model
+artifacts are excluded from the GitHub repository.
+
+## Testing
+
+Run:
+
+    python -m pytest tests -q
+
+Functional testing verifies software behavior and
+does not establish reliable detection accuracy.
+
+## Limitations
+
+- Limited generalization to unseen generators.
+- Low AI detection recall on the final pilot.
+- Sensitivity to image post-processing.
+- Potential dataset and image-format confounding.
+- Human-created digital designs may trigger anomalies.
+- Anomaly scores are not probabilities.
+- No evaluated detector is approved for reliable
+  real-world deployment.
+
+## Release
+
+Version 2.0.0 - Academic Research Prototype
+
+## Institution
+
+Department of Computer Science and Engineering
+
+Vardhaman College of Engineering, Hyderabad, India.
+
+## Disclaimer
+
+VeriVision AI is intended for academic research
+and experimental demonstration.
+
+An anomaly does not prove AI generation.
+The absence of an anomaly does not prove authenticity.
+Manual verification remains necessary.

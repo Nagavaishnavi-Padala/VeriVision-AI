@@ -56,7 +56,7 @@ def verify_checksum(path, expected):
 
 def validate_input_image(
     image_path,
-    max_image_size_mb=10,
+    max_image_size_mb=25,
     max_image_pixels=40000000,
     minimum_dimension=32,
     supported_formats=("JPEG", "PNG", "WEBP")

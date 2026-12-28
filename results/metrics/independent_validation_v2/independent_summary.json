@@ -1,0 +1,15 @@
+{
+    "module": "21 Part 3",
+    "total_images": 28,
+    "independent_parents": 14,
+    "models_evaluated": 3,
+    "evaluation_rows": 6,
+    "primary_candidate": "expanded_original__late_fusion",
+    "model_retrained": false,
+    "threshold_retuned": false,
+    "frozen_selection_sha256": "19c3d67aecb50f7375667a109c226b76a89639b80eaca7411c9326a7cb235ccf",
+    "manifest_sha256": "2547eb7684a83fcb40950eed9e14ec410bfb79a0c04d69bd59488e9af61632f2",
+    "protected_artifacts_unchanged": true,
+    "approved_for_deployment": false,
+    "execution_time_seconds": 12.04
+}

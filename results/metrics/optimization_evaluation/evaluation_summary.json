@@ -1,0 +1,16 @@
+{
+    "module": "21 Part 1",
+    "benchmark_images": 2000,
+    "external_images": 700,
+    "diagnostic_images": 32,
+    "controlled_jpeg_images": 2000,
+    "models_evaluated": 6,
+    "model_retrained": false,
+    "threshold_modified": false,
+    "original_model_unchanged": true,
+    "candidate_models_unchanged": true,
+    "primary_candidate": "stability_aware",
+    "primary_policy": "image",
+    "fresh_independent_evaluation": false,
+    "execution_time_seconds": 310.97
+}

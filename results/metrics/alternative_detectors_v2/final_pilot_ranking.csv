@@ -1,0 +1,16 @@
+model,mean_balanced_accuracy,mean_recall,mean_fpr,mean_auc,minimum_recall,maximum_fpr
+mahalanobis__semantic,0.5,0.0,0.0,0.425,0.0,0.0
+knn__semantic,0.5,0.0,0.0,0.4,0.0,0.0
+one_class_svm__semantic,0.5,0.0,0.0,0.2625,0.0,0.0
+mahalanobis__fusion,0.475,0.0,0.05,0.2375,0.0,0.1
+isolation_forest__semantic,0.45,0.0,0.1,0.22499999999999998,0.0,0.1
+isolation_forest__fusion,0.42500000000000004,0.0,0.15000000000000002,0.3,0.0,0.2
+expanded_original__semantic_only,0.42500000000000004,0.0,0.15000000000000002,0.22499999999999998,0.0,0.2
+expanded_original__late_fusion,0.375,0.0,0.25,0.14999999999999997,0.0,0.3
+isolation_forest__forensic,0.35,0.0,0.3,0.1125,0.0,0.3
+knn__forensic,0.3,0.0,0.4,0.0875,0.0,0.5
+one_class_svm__forensic,0.3,0.0,0.4,0.05,0.0,0.5
+mahalanobis__forensic,0.275,0.0,0.45,0.1125,0.0,0.5
+one_class_svm__fusion,0.25,0.0,0.5,0.0875,0.0,0.7
+knn__fusion,0.225,0.0,0.55,0.11249999999999999,0.0,0.6
+original_fusion,0.22499999999999998,0.0,0.55,0.16249999999999998,0.0,0.7

@@ -1,0 +1,35 @@
+project: VeriVision AI
+version: "2.0.0"
+release_type: academic_research_prototype
+
+application:
+  host: "127.0.0.1"
+  port: 8001
+  default_model: original_fusion
+  available_models: 13
+  maximum_upload_mib: 25
+
+features:
+  semantic_dimensions: 384
+  forensic_dimensions: 72
+  baseline_fused_dimensions: 284
+
+training:
+  authentic_only_detector_training: true
+  synthetic_training_images: 0
+
+evaluation:
+  initial_dataset_images: 6000
+  initial_benchmark_images: 2000
+  external_benchmark_images: 700
+  expanded_authentic_originals: 5000
+  expanded_total_images: 14430
+  alternative_models: 12
+  final_pilot_models: 15
+  final_pilot_images: 28
+  final_pilot_ai_recall: 0.0
+
+deployment:
+  approved_for_deployment: false
+  manual_verification_required: true
+  intended_use: academic_research

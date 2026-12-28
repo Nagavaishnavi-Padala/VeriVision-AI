@@ -1,0 +1,9 @@
+{
+    "training_originals": 4300,
+    "paired_augmented_images": 8100,
+    "feature_dimensions_analyzed": 456,
+    "fit_reference": "original_training_images",
+    "validation_used": false,
+    "test_data_used": false,
+    "method": "Absolute feature difference normalized by original training standard deviation"
+}
