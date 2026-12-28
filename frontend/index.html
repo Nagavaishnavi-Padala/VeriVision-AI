@@ -152,6 +152,24 @@
 
                 </div>
 
+                <div class="model-selection">
+
+                    <label for="model-select">
+                        Detection model
+                    </label>
+
+                    <select id="model-select">
+                        <option value="original_fusion">
+                            Original Isolation Forest Fusion
+                        </option>
+                    </select>
+
+                    <p id="model-description" class="note">
+                        Original research baseline.
+                    </p>
+
+                </div>
+
                 <div class="actions">
 
                     <button id="predict-button"
@@ -188,7 +206,11 @@
                     </span>
 
                 </div>
-
+                <p class="disclaimer">
+                    Designed primarily for photographic images.
+                    Human-created diagrams, screenshots, illustrations
+                                                                                                                                                                               and digital artwork may also trigger anomalies.
+                </p>
                 <p class="privacy-note">
                     Your image is processed by the local backend.
                     Temporary uploads are removed after normal processing.
@@ -218,6 +240,9 @@
                         <h2 id="prediction-text">—</h2>
 
                     </div>
+
+                    <p id="active-model"
+                       class="note"></p>
 
                     <div class="metrics-grid">
 
@@ -262,9 +287,9 @@
                         </div>
 
                         <div class="scale-labels">
-                            <span>0.0</span>
-                            <span>0.5</span>
-                            <span>1.0</span>
+                            <span id="scale-min">0.0</span>
+                            <span id="scale-mid">0.5</span>
+                            <span id="scale-max">1.0</span>
                         </div>
 
                         <div class="score-legend">
@@ -469,6 +494,43 @@
                 </table>
 
             </div>
+
+            <h3>Extended model investigation</h3>
+
+            <div class="research-stats">
+                <div>
+                    <strong>15</strong>
+                    <span>Models compared in final pilot</span>
+                </div>
+                <div>
+                    <strong>90.47%</strong>
+                    <span>KNN semantic benchmark ROC-AUC</span>
+                </div>
+                <div>
+                    <strong>0%</strong>
+                    <span>Final pilot AI recall</span>
+                </div>
+            </div>
+
+            <p class="research-note">
+                KNN semantic achieved 60.60% balanced
+                accuracy, 22.70% AI recall and 1.50%
+                false positive rate on the reused
+                COCO/Synthbuster benchmark.
+                The final pilot included 10 authentic
+                and 4 AI-generated source images,
+                each tested in original and WhatsApp form.
+                All 15 compared models missed the AI images.
+                The alternative models have not undergone
+                fresh independent validation.
+            </p>
+
+            <p class="disclaimer">
+                Academic research prototype only.
+                No evaluated detector is approved for
+                reliable real-world deployment.
+                Anomaly scores are not proof of authenticity.
+            </p>
 
             <p class="research-note">
                 The fused model obtained 57.14% accuracy

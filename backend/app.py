@@ -25,6 +25,14 @@ from backend.model_service import (
 )
 
 
+from backend.experimental_service import (
+    ExperimentalService,
+    MODEL_NAMES,
+    BASELINE,
+    DISCLAIMER as RESEARCH_DISCLAIMER,
+)
+
+
 ROOT = Path(__file__).resolve().parents[1]
 
 LOGGER = logging.getLogger(__name__)
@@ -103,6 +111,10 @@ def create_app(
             work_directory
         )
 
+        app.state.experimental_service = (
+            ExperimentalService(predictor)
+        )
+
         app.state.inference_lock = (
             threading.Lock()
         )
@@ -167,11 +179,40 @@ def create_app(
             ]["version"],
         }
 
+    @app.get("/api/models")
+    def available_models(request: Request):
+
+        return {
+            "models": (
+                request.app.state.experimental_service
+                .available_models()
+            ),
+            "default": BASELINE,
+        }
+
     def process_image(
         request,
         file,
-        explain=False
+        explain=False,
+        model=BASELINE
     ):
+
+        if model not in MODEL_NAMES:
+
+            raise HTTPException(
+                status_code=400,
+                detail="Unknown detection model."
+            )
+
+        if explain and model != BASELINE:
+
+            raise HTTPException(
+                status_code=400,
+                detail=(
+                    "Forensic explanation is available "
+                    "only for the original fusion model."
+                )
+            )
 
         service = request.app.state.service
 
@@ -240,16 +281,54 @@ def create_app(
                             )
                         )
 
-                    return service.explain(
+                    result = service.explain(
                         path,
                         metadata,
                         directory / "explanation"
                     )
 
-                return service.predict(
+                    result.update({
+                        "model_id": BASELINE,
+                        "model_name": MODEL_NAMES[BASELINE],
+                        "experimental": False,
+                        "approved_for_deployment": False,
+                        "disclaimer": RESEARCH_DISCLAIMER,
+                    })
+
+                    return result
+
+                if model != BASELINE:
+
+                    try:
+
+                        return (
+                            request.app.state
+                            .experimental_service.predict(
+                                path, metadata, model
+                            )
+                        )
+
+                    except FileNotFoundError:
+
+                        raise HTTPException(
+                            status_code=503,
+                            detail="Experimental model unavailable."
+                        )
+
+                result = service.predict(
                     path,
                     metadata
                 )
+
+                result.update({
+                    "model_id": BASELINE,
+                    "model_name": MODEL_NAMES[BASELINE],
+                    "experimental": False,
+                    "approved_for_deployment": False,
+                    "disclaimer": RESEARCH_DISCLAIMER,
+                })
+
+                return result
 
         except HTTPException:
 
@@ -276,25 +355,29 @@ def create_app(
     @app.post("/api/predict")
     def predict(
         request: Request,
-        file: UploadFile = File(...)
+        file: UploadFile = File(...),
+        model: str = BASELINE
     ):
 
         return process_image(
             request,
             file,
-            explain=False
+            explain=False,
+            model=model
         )
 
     @app.post("/api/explain")
     def explain(
         request: Request,
-        file: UploadFile = File(...)
+        file: UploadFile = File(...),
+        model: str = BASELINE
     ):
 
         return process_image(
             request,
             file,
-            explain=True
+            explain=True,
+            model=model
         )
 
     frontend_directory = ROOT / "frontend"

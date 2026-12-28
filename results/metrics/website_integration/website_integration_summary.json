@@ -1,0 +1,16 @@
+{
+    "module": 22,
+    "models_available": 13,
+    "models_tested": 13,
+    "test_images": 2,
+    "prediction_requests": 26,
+    "successful_requests": 26,
+    "baseline_explanation_passed": true,
+    "experimental_explanation_restricted": true,
+    "invalid_model_rejected": true,
+    "frontend_available": true,
+    "model_artifacts_unchanged": true,
+    "evaluation_type": "functional_integration",
+    "fresh_independent_validation": false,
+    "approved_for_deployment": false
+}

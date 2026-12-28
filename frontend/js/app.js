@@ -15,6 +15,75 @@ let previewUrl = null;
 let lastResult = null;
 let isBusy = false;
 
+const BASELINE_MODEL = "original_fusion";
+
+async function loadModels() {
+
+    try {
+
+        const response = await fetch("/api/models");
+
+        if (!response.ok) {
+            throw new Error("Model list unavailable");
+        }
+
+        const data = await response.json();
+
+        const select = $("model-select");
+
+        select.replaceChildren();
+
+        for (const model of data.models) {
+
+            const option = document.createElement("option");
+
+            option.value = model.id;
+
+            option.textContent = model.name
+                + (model.available ? "" : " (Unavailable)");
+
+            option.disabled = !model.available;
+
+            select.appendChild(option);
+
+        }
+
+        select.value = BASELINE_MODEL;
+
+        updateModelDescription();
+
+    } catch (error) {
+
+        $("model-description").textContent =
+            "Experimental model list unavailable.";
+
+    }
+
+}
+
+function updateModelDescription() {
+
+    const baseline =
+        $("model-select").value === BASELINE_MODEL;
+
+    $("model-description").textContent = baseline
+        ? "Original research baseline. Forensic explanation available."
+        : "Experimental detector. Prediction only; no forensic explanation.";
+
+    updateButtons();
+
+}
+
+$("model-select").addEventListener("change", () => {
+
+    resetResults();
+
+    hideError();
+
+    updateModelDescription();
+
+});
+
 
 // Backend connection
 
@@ -102,7 +171,10 @@ function updateButtons() {
         !selectedFile || isBusy;
 
     $("explain-button").disabled =
-        !selectedFile || isBusy;
+        !selectedFile || isBusy
+        || $("model-select").value !== BASELINE_MODEL;
+
+    $("model-select").disabled = isBusy;
 
     $("browse-button").disabled =
         isBusy;
@@ -385,7 +457,12 @@ function renderResult(result) {
     $("result-content").hidden = false;
 
     $("prediction-text").textContent =
-        result.prediction;
+        result.prediction_label === 1
+        ? "Anomaly detected"
+        : "No anomaly detected";
+
+    $("active-model").textContent =
+        "Model: " + (result.model_name || "Original fusion");
 
     $("prediction-box").className =
         "prediction-box "
@@ -409,11 +486,42 @@ function renderResult(result) {
             result.processing_time_seconds
         ).toFixed(2) + " s";
 
+    let minimum = 0;
+    let maximum = 1;
+
+    if (result.experimental) {
+
+        const lower = Math.min(0, score, threshold);
+        const upper = Math.max(0, score, threshold);
+
+        const padding = Math.max(
+            (upper - lower) * 0.1,
+            0.000001
+        );
+
+        minimum = lower - padding;
+        maximum = upper + padding;
+
+    }
+
+    const range = maximum - minimum;
+
     const scorePosition =
-        Math.max(0, Math.min(1, score));
+        Math.max(0, Math.min(
+            1, (score - minimum) / range
+        ));
 
     const thresholdPosition =
-        Math.max(0, Math.min(1, threshold));
+        Math.max(0, Math.min(
+            1, (threshold - minimum) / range
+        ));
+
+    $("scale-min").textContent = minimum.toPrecision(4);
+
+    $("scale-mid").textContent =
+        ((minimum + maximum) / 2).toPrecision(4);
+
+    $("scale-max").textContent = maximum.toPrecision(4);
 
     $("score-marker").style.left =
         (scorePosition * 100) + "%";
@@ -538,9 +646,12 @@ async function analyzeImage(
         selectedFile
     );
 
-    const endpoint = withExplanation
+    const route = withExplanation
         ? "/api/explain"
         : "/api/predict";
+
+    const endpoint = route + "?model="
+        + encodeURIComponent($("model-select").value);
 
     try {
 
@@ -706,6 +817,8 @@ $("download-heatmap").addEventListener(
 
 
 // Initial state
+
+loadModels();
 
 updateButtons();
 
